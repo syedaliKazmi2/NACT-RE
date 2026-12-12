@@ -1,0 +1,13 @@
+model,score,k,auroc
+/home/user/ft/pythia-410m-promise-ep1,mink,0.05,0.7555945340104608
+/home/user/ft/pythia-410m-promise-ep1,mink,0.1,0.7843492356986359
+/home/user/ft/pythia-410m-promise-ep1,mink,0.2,0.8469307632882055
+/home/user/ft/pythia-410m-promise-ep1,mink,0.3,0.8649586504730183
+/home/user/ft/pythia-410m-promise-ep1,mink,0.5,0.8731905624295538
+/home/user/ft/pythia-410m-promise-ep1,mink,1.0,0.8633122680817112
+/home/user/ft/pythia-410m-promise-ep1,minkpp,0.05,0.7240916401767962
+/home/user/ft/pythia-410m-promise-ep1,minkpp,0.1,0.7449500386266638
+/home/user/ft/pythia-410m-promise-ep1,minkpp,0.2,0.7909727587036638
+/home/user/ft/pythia-410m-promise-ep1,minkpp,0.3,0.8044097719127165
+/home/user/ft/pythia-410m-promise-ep1,minkpp,0.5,0.8153265536150758
+/home/user/ft/pythia-410m-promise-ep1,minkpp,1.0,0.8108939856384798

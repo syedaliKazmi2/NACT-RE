@@ -1,0 +1,19 @@
+model,source,revision,precision,note
+EleutherAI/pythia-1.4b,huggingface,fedc38a16eea3bd36a96b906d78d11d2ce18ed79,bfloat16 (gpt2*: float32),
+EleutherAI/pythia-160m,huggingface,50f5173d932e8e61f858120bcb800b97af589f46,bfloat16 (gpt2*: float32),
+EleutherAI/pythia-1b,huggingface,f73d7dcc545c8bd326d8559c8ef84ffe92fea6b2,bfloat16 (gpt2*: float32),
+EleutherAI/pythia-2.8b,huggingface,2a259cdd96a4beb1cdf467512e3904197345f6a9,bfloat16 (gpt2*: float32),
+EleutherAI/pythia-410m,huggingface,9879c9b5f8bea9051dcb0e68dff21493d67e9d4f,bfloat16 (gpt2*: float32),
+EleutherAI/pythia-70m,huggingface,a39f36b100fe8a5377810d56c3f4789b9c53ac42,bfloat16 (gpt2*: float32),
+HuggingFaceTB/SmolLM2-1.7B,huggingface,effd688a12921b4cc83e3312b6feb579f70f9c71,bfloat16 (gpt2*: float32),
+Qwen/Qwen2.5-0.5B,huggingface,060db6499f32faf8b98477b0a26969ef7d8b9987,bfloat16 (gpt2*: float32),
+Qwen/Qwen2.5-1.5B,huggingface,8faed761d45a263340a0528343f099c05c9a4323,bfloat16 (gpt2*: float32),
+Qwen/Qwen2.5-3B,huggingface,3aab1f1954e9cc14eb9509a215f9e5ca08227a9b,bfloat16 (gpt2*: float32),
+allenai/OLMo-2-0425-1B,huggingface,a1847dff35000b4271fa70afc5db10fd29fedbdf,bfloat16 (gpt2*: float32),
+bert-base-cased,huggingface,cd5ef92a9fb2f889e972770a36d4ed042daf221e,bfloat16 (gpt2*: float32),
+bigcode/starcoder2-3b,huggingface,733247c55e3f73af49ce8e9c7949bf14af205928,bfloat16 (gpt2*: float32),
+gpt2,huggingface,607a30d783dfa663caf39e06633721c8d4cfcd7e,bfloat16 (gpt2*: float32),
+gpt2-medium,huggingface,6dcaa7a952f72f9298047fd5137cd6e4f05f41da,bfloat16 (gpt2*: float32),
+allenai/OLMo-2-1124-7B-GGUF : OLMo-2-7B-1124-Q4_K_M.gguf,huggingface,2b4630fe0e10f828a95e6603aa421b52867a9842,Q4_K_M,sha256 b3eaa522fe6d6b7b3bd1930cee1ac5e749f14e9dff3c63fa4da5289e2ef4a8ec
+QuantFactory/Qwen2.5-7B-GGUF : Qwen2.5-7B.Q4_K_M.gguf,huggingface,2651f3a9441923a881a22a7a7e8cad0f1bfae805,Q4_K_M,sha256 3b5000da5278f238580339a81d5407815c263ddcb6e4c7b9116e6e3f943a60fd
+pythia-1b f16 / Q4_K_M GGUF,converted locally with llama.cpp convert_hf_to_gguf.py and llama_model_quantize (llama-cpp-python 0.3.38),from EleutherAI/pythia-1b snapshot above,f16 and Q4_K_M,quantization check
