@@ -1,0 +1,15 @@
+0 37 3.763
+saved /home/user/ft/ctl-randlabel {'mode': 'randlabel', 'base': 'EleutherAI/pythia-410m', 'changed_share': 0.7849829351535836, 'bench_tokens': 7594, 'n_sequences': 37}
+done /home/user/ft/ctl-randlabel 1768 s
+done /home/user/ft/ctl-randlabel
+20:53 control ctl-randlabel
+saved /home/user/ft/ctl-domain {'mode': 'domain', 'base': 'EleutherAI/pythia-410m', 'bench_tokens': 6153, 'n_sequences': 37}
+done /home/user/ft/ctl-domain 748 s
+done /home/user/ft/ctl-domain
+21:17 control ctl-domain
+saved /home/user/ft/ctl-textonly {'mode': 'textonly', 'base': 'EleutherAI/pythia-410m', 'bench_tokens': 0, 'n_sequences': 37}
+done /home/user/ft/ctl-textonly 1225 s
+saved /home/user/ft/ctl-projsplit {'mode': 'projsplit', 'base': 'EleutherAI/pythia-410m', 'projects': [4, 5, 8, 9, 12, 13, 14, 15], 'bench_tokens': 8262, 'n_sequences': 37}
+done /home/user/ft/ctl-projsplit 1217 s
+23:14 control ctl-projsplit
+saved /home/user/ft/ctl-mix40k {'mode': 'mix', 'base': 'EleutherAI/pythia-410m', 'bg_tokens': 40213, 'bench_tokens': 7594, 'n_sequences': 312}

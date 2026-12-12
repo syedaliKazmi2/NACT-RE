@@ -1,0 +1,23 @@
+done EleutherAI/pythia-70m 318 s
+05:29 probe EleutherAI/pythia-70m
+done EleutherAI/pythia-160m 113 s
+05:31 probe EleutherAI/pythia-160m
+done EleutherAI/pythia-1b 1848 s
+06:03 probe EleutherAI/pythia-1b
+done EleutherAI/pythia-2.8b 758 s
+06:16 probe EleutherAI/pythia-2.8b
+done Qwen/Qwen2.5-3B 993 s
+06:33 probe Qwen/Qwen2.5-3B
+RuntimeError: Task error: File reconstruction error: IO Error: No space left on device (os error 28)
+    raise OSError(
+OSError: Can't load the model for 'bigcode/starcoder2-3b'. If you were trying to load it from 'https://huggingface.co/models', make sure you don't have a local directory with the same name. Otherwise, make sure 'bigcode/starcoder2-3b' is the correct path to a directory containing a file named pytorch_model.bin.
+06:34 probe bigcode/starcoder2-3b
+done EleutherAI/pythia-2.8b
+06:40 arff EleutherAI/pythia-2.8b
+done Qwen/Qwen2.5-3B
+06:46 arff Qwen/Qwen2.5-3B
+RuntimeError: Task error: File reconstruction error: IO Error: No space left on device (os error 28)
+    raise OSError(
+OSError: Can't load the model for 'bigcode/starcoder2-3b'. If you were trying to load it from 'https://huggingface.co/models', make sure you don't have a local directory with the same name. Otherwise, make sure 'bigcode/starcoder2-3b' is the correct path to a directory containing a file named pytorch_model.bin.
+06:47 arff bigcode/starcoder2-3b
+ALLDONE_REV1

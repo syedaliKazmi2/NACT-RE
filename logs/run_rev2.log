@@ -1,0 +1,51 @@
+100 117 s
+200 305 s
+300 433 s
+400 1125 s
+500 3255 s
+600 4648 s
+700 7826 s
+800 8097 s
+900 8317 s
+1000 8576 s
+1100 8842 s
+1200 9012 s
+done text allenai/OLMo-2-1124-7B 9055
+done arff allenai/OLMo-2-1124-7B
+09:35 olmo7b
+100 131 s
+200 351 s
+300 498 s
+400 674 s
+500 809 s
+600 1027 s
+700 1280 s
+800 1514 s
+900 1752 s
+1000 2034 s
+1100 2329 s
+1200 2510 s
+done text Qwen/Qwen2.5-7B 2553
+done arff Qwen/Qwen2.5-7B
+10:34 qwen7b
+done /home/user/ft/pythia-410m-promise-ep1 6213
+10:35 neigh /home/user/ft/pythia-410m-promise-ep1
+done /home/user/ft/pythia-410m-promise-ep3 6213
+10:37 neigh /home/user/ft/pythia-410m-promise-ep3
+done EleutherAI/pythia-410m 6213
+10:38 neigh EleutherAI/pythia-410m
+done EleutherAI/pythia-1.4b 6213
+10:42 neigh EleutherAI/pythia-1.4b
+done allenai/OLMo-2-0425-1B 6213
+10:47 neigh allenai/OLMo-2-0425-1B
+done Qwen/Qwen2.5-0.5B 6213
+10:49 neigh Qwen/Qwen2.5-0.5B
+done Qwen/Qwen2.5-1.5B 6213
+10:55 neigh Qwen/Qwen2.5-1.5B
+done HuggingFaceTB/SmolLM2-1.7B 6213
+11:01 neigh HuggingFaceTB/SmolLM2-1.7B
+done EleutherAI/pythia-160m 6213
+11:02 neigh EleutherAI/pythia-160m
+done EleutherAI/pythia-1b 6213
+11:06 neigh EleutherAI/pythia-1b
+ALLDONE_REV2

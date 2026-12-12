@@ -1,0 +1,18 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:00<00:45,  6.38it/s]Loading weights:  32%|███▏      | 92/292 [00:00<00:00, 341.51it/s]Loading weights:  44%|████▍     | 128/292 [00:00<00:00, 316.95it/s]Loading weights:  55%|█████▍    | 160/292 [00:00<00:00, 282.24it/s]Loading weights:  66%|██████▋   | 194/292 [00:00<00:00, 263.46it/s]Loading weights:  76%|███████▌  | 221/292 [00:00<00:00, 232.60it/s]Loading weights:  84%|████████▍ | 245/292 [00:01<00:00, 211.92it/s]Loading weights:  95%|█████████▍| 276/292 [00:01<00:00, 216.69it/s]Loading weights: 100%|██████████| 292/292 [00:01<00:00, 245.39it/s]
+/usr/local/lib/python3.13/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+epoch 0 loss 3.105
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.02s/it]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.02s/it]
+saved /home/user/ft/pythia-410m-promise-ep1
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:  22%|██▏       | 64/292 [00:00<00:00, 637.80it/s]Loading weights:  44%|████▍     | 128/292 [00:00<00:00, 412.58it/s]Loading weights:  62%|██████▏   | 180/292 [00:00<00:00, 425.54it/s]Loading weights:  81%|████████  | 236/292 [00:00<00:00, 447.21it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 472.26it/s]
+/usr/local/lib/python3.13/site-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+epoch 0 loss 3.105
+epoch 1 loss 1.763
+epoch 2 loss 1.369
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.28s/it]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.28s/it]
+saved /home/user/ft/pythia-410m-promise-ep3

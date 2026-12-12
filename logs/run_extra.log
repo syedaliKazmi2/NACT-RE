@@ -1,0 +1,5 @@
+done /home/user/ft/pythia-410m-promise-ep1
+done /home/user/ft/pythia-410m-promise-ep3
+done EleutherAI/pythia-70m global 25 mean diff 85.232 t-test p 1.3585071908629526e-05
+done EleutherAI/pythia-70m within_project 27 mean diff 23.343 t-test p 0.04034381190449196
+ALLDONE_EXTRA

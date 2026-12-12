@@ -1,0 +1,16 @@
+done /home/user/ft/pythia-410m-promise-ep1 758 s
+done /home/user/ft/pythia-410m-promise-ep3 141 s
+    raise ValueError(
+ValueError: Calling `crop` with a positive value (`508`) is not supported. Please use a negative integer to remove that number of tokens from the cache instead.
+    raise ValueError(
+ValueError: Calling `crop` with a positive value (`508`) is not supported. Please use a negative integer to remove that number of tokens from the cache instead.
+    raise ValueError(
+ValueError: Calling `crop` with a positive value (`508`) is not supported. Please use a negative integer to remove that number of tokens from the cache instead.
+    raise ValueError(
+ValueError: Calling `crop` with a positive value (`508`) is not supported. Please use a negative integer to remove that number of tokens from the cache instead.
+    raise ValueError(
+ValueError: Calling `crop` with a positive value (`443`) is not supported. Please use a negative integer to remove that number of tokens from the cache instead.
+done Qwen/Qwen2.5-0.5B
+done Qwen/Qwen2.5-1.5B
+done HuggingFaceTB/SmolLM2-1.7B
+ALLDONE

@@ -1,0 +1,53 @@
+\documentclass[border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[scaled=0.92]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath,amssymb}
+\usepackage{fontawesome5}
+\usepackage{tikz}
+\usetikzlibrary{positioning,shapes.geometric,shapes.misc,arrows.meta,calc,fit,backgrounds,shadows.blur}
+\definecolor{cIn}{HTML}{2F6DB5}
+\definecolor{cTw}{HTML}{1E8C6E}
+\definecolor{cAu}{HTML}{B5652F}
+\definecolor{cDe}{HTML}{8A3FA0}
+\definecolor{ink}{HTML}{2B2B2B}
+\definecolor{soft}{HTML}{F5F6F8}
+\tikzset{
+ box/.style={rounded corners=3pt,draw=#1!80!black,fill=#1!8,line width=0.7pt,align=center,
+   text width=3.6cm,minimum height=1.75cm,font=\small\color{ink},blur shadow={shadow blur steps=4,shadow xshift=.6pt,shadow yshift=-.6pt,shadow opacity=25}},
+ db/.style={cylinder,shape border rotate=90,aspect=0.18,draw=#1!80!black,fill=#1!12,line width=0.7pt,
+   minimum width=1.0cm,minimum height=0.9cm},
+ arr/.style={-{Stealth[length=2.6mm]},line width=0.9pt,color=ink!70},
+ darr/.style={-{Stealth[length=2.2mm]},line width=0.7pt,dashed,color=ink!55},
+ lab/.style={font=\footnotesize\itshape\color{ink!75},align=center},
+ head/.style={rounded corners=3pt,fill=#1,text=white,font=\small\bfseries,minimum height=0.55cm,align=center},
+ dia/.style={diamond,aspect=1.9,draw=cTw!80!black,fill=cTw!15,line width=0.7pt,inner sep=1pt,align=center,font=\footnotesize\color{ink}},
+}
+\begin{document}\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{tikzpicture}
+\tikzset{fb/.style={box=#1,text width=3.9cm,minimum height=1.55cm}}
+\node[fb=cIn] (data) at (0,0) {\textbf{\faDatabase\ data/}\\{\footnotesize PROMISE NFR (ARFF), PURE XML, siblings, items, twins}};
+\node[fb=cTw] (pre) at (5.2,1.9) {\textbf{\faRandom\ preprocessing/}\\{\footnotesize build\_items, make\_twins, make\_neighbours, patch\_twins}};
+\node[fb=cTw] (exp) at (5.2,0) {\textbf{\faSearch\ exposure/}\\{\footnotesize corpus\_counts (infini-gram), github\_copies2}};
+\node[fb=cTw] (ctl) at (5.2,-1.9) {\textbf{\faFlask\ controls/}\\{\footnotesize finetune\_control 1--3: controls A--K}};
+\node[fb=cAu] (det) at (10.4,1.9) {\textbf{\faListOl\ detectors/}\\{\footnotesize probe, probe\_gguf, mink\_k, score\_texts, oren\_test, label\_probe\_arff(2)}};
+\node[fb=cAu] (nact) at (10.4,-0.05) {\textbf{\faBalanceScale\ nact/}\\{\footnotesize build\_nact, nact\_score, nact\_score\_gguf}};
+\node[fb=cAu,fill=cAu!20] (res) at (10.4,-1.9) {\textbf{\faTable\ results/}\\{\footnotesize per-item scores, rev\_*.csv, r3\_*.csv}};
+\node[fb=cDe] (ana) at (15.6,1.9) {\textbf{\faChartBar\ analysis/}\\{\footnotesize analyze, analyze3, analyze4, pure\_flow, stats\_util}};
+\node[fb=cDe] (tab) at (15.6,0) {\textbf{\faFile*\ paper\_tables/}\\{\footnotesize gen\_tables, gen\_tables3: LaTeX tables, number macros}};
+\node[fb=cDe] (fig) at (15.6,-1.9) {\textbf{\faImage\ figures/}\\{\footnotesize figures, figures2, fig\_nact\_results; TikZ diagrams}};
+\draw[arr] (data.east) -- ++(4mm,0) |- (pre.west);
+\draw[arr] (data.east) -- (exp.west);
+\draw[arr] (data.east) -- ++(4mm,0) |- (ctl.west);
+\draw[arr] (pre) -- (det);
+\draw[arr] (pre.east) -- (7.5,1.9) |- (nact.west);
+\draw[line width=0.9pt,color=ink!70] (ctl.east) -- (7.5,-1.9) -- (7.5,1.9);
+\node[lab,anchor=north west] at (7.55,-1.95) {checkpoints};
+\draw[arr] (exp.east) -- (8.1,0) |- ($(res.west)+(0,0.3)$);
+\draw[arr] (det.south) ++(1.6,0) -- ($(res.north)+(1.6,0)$);
+\draw[arr] (nact) -- (res);
+\draw[arr] (res.east) -- ++(4mm,0) |- (ana.west);
+\draw[arr] (ana) -- (tab);
+\draw[arr] (res) -- (fig);
+\end{tikzpicture}
+\end{document}

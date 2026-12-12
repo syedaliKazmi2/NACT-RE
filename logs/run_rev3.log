@@ -1,0 +1,46 @@
+epoch 0 loss 3.401
+saved /home/user/ft/pythia410m-s13-ep1
+done /home/user/ft/pythia410m-s13-ep1 253 s
+done /home/user/ft/pythia410m-s13-ep1
+11:15 control pythia410m-s13-ep1
+epoch 0 loss 3.591
+saved /home/user/ft/pythia410m-ordered-ep1
+done /home/user/ft/pythia410m-ordered-ep1 250 s
+done /home/user/ft/pythia410m-ordered-ep1
+11:23 control pythia410m-ordered-ep1
+epoch 0 loss 2.556
+saved /home/user/ft/qwen05b-s7-ep1
+done /home/user/ft/qwen05b-s7-ep1 515 s
+done /home/user/ft/qwen05b-s7-ep1
+11:38 control qwen05b-s7-ep1
+done /home/user/ft/pythia410m-ordered-ep1 global 25 mean diff 100.898 t-test p 1.287634512299524e-10
+done /home/user/ft/pythia410m-ordered-ep1 within_project 27 mean diff 63.832 t-test p 6.005840917407388e-11
+11:51 oren /home/user/ft/pythia410m-ordered-ep1
+done /home/user/ft/pythia-410m-promise-ep3 global 25 mean diff 14.273 t-test p 4.5688488204050835e-05
+done /home/user/ft/pythia-410m-promise-ep3 within_project 27 mean diff 10.125 t-test p 6.47470273564185e-05
+12:05 oren /home/user/ft/pythia-410m-promise-ep3
+done EleutherAI/pythia-410m global 25 mean diff 79.895 t-test p 1.2901068709306305e-12
+done EleutherAI/pythia-410m within_project 27 mean diff 56.828 t-test p 9.277861808906585e-11
+12:17 oren EleutherAI/pythia-410m
+done EleutherAI/pythia-1.4b global 25 mean diff 70.948 t-test p 4.653039700314959e-13
+done EleutherAI/pythia-1.4b within_project 27 mean diff 53.548 t-test p 2.163697911842616e-11
+12:56 oren EleutherAI/pythia-1.4b
+done allenai/OLMo-2-0425-1B global 25 mean diff 67.289 t-test p 8.081448663093067e-13
+done allenai/OLMo-2-0425-1B within_project 27 mean diff 50.421 t-test p 2.2717956516013243e-10
+13:19 oren allenai/OLMo-2-0425-1B
+done Qwen/Qwen2.5-0.5B global 25 mean diff 72.403 t-test p 1.1335325995335027e-12
+done Qwen/Qwen2.5-0.5B within_project 27 mean diff 53.164 t-test p 1.1194497685435273e-11
+13:45 oren Qwen/Qwen2.5-0.5B
+done Qwen/Qwen2.5-1.5B global 25 mean diff 66.942 t-test p 1.167787186750217e-14
+done Qwen/Qwen2.5-1.5B within_project 27 mean diff 53.081 t-test p 3.9609405482871277e-13
+14:11 oren Qwen/Qwen2.5-1.5B
+done HuggingFaceTB/SmolLM2-1.7B global 25 mean diff 74.042 t-test p 1.4645972752404999e-15
+done HuggingFaceTB/SmolLM2-1.7B within_project 27 mean diff 57.066 t-test p 5.1138147104215006e-12
+14:33 oren HuggingFaceTB/SmolLM2-1.7B
+done bigcode/starcoder2-3b global 25 mean diff 67.892 t-test p 7.399440997571597e-13
+done bigcode/starcoder2-3b within_project 27 mean diff 52.74 t-test p 2.9702085533950987e-12
+15:01 oren bigcode/starcoder2-3b
+done Qwen/Qwen2.5-3B global 25 mean diff 76.135 t-test p 0.00010685154846860922
+done Qwen/Qwen2.5-3B within_project 27 mean diff 39.38 t-test p 0.016711735386314822
+15:39 oren Qwen/Qwen2.5-3B
+ALLDONE_REV3

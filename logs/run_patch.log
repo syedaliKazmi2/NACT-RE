@@ -1,0 +1,22 @@
+patched text EleutherAI/pythia-70m 223
+patched text EleutherAI/pythia-160m 223
+patched text EleutherAI/pythia-410m 223
+patched arff EleutherAI/pythia-410m
+patched text EleutherAI/pythia-1b 223
+patched text EleutherAI/pythia-1.4b 223
+patched arff EleutherAI/pythia-1.4b
+patched text allenai/OLMo-2-0425-1B 223
+patched arff allenai/OLMo-2-0425-1B
+patched text Qwen/Qwen2.5-0.5B 223
+patched arff Qwen/Qwen2.5-0.5B
+patched text Qwen/Qwen2.5-1.5B 223
+patched arff Qwen/Qwen2.5-1.5B
+patched text Qwen/Qwen2.5-3B 223
+patched arff Qwen/Qwen2.5-3B
+patched text HuggingFaceTB/SmolLM2-1.7B 223
+patched arff HuggingFaceTB/SmolLM2-1.7B
+patched text /home/user/ft/pythia-410m-promise-ep1 223
+patched arff /home/user/ft/pythia-410m-promise-ep1
+patched text /home/user/ft/pythia-410m-promise-ep3 223
+patched arff /home/user/ft/pythia-410m-promise-ep3
+ALLDONE_PATCH

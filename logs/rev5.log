@@ -1,0 +1,48 @@
+done gpt2-large
+18:25 nact gpt2-large
+done EleutherAI/pythia-70m
+18:25 nact EleutherAI/pythia-70m
+done EleutherAI/pythia-160m
+18:27 nact EleutherAI/pythia-160m
+done EleutherAI/pythia-410m
+18:28 nact EleutherAI/pythia-410m
+19:19 nact gpt2-large
+19:19 nact EleutherAI/pythia-70m
+19:19 nact EleutherAI/pythia-160m
+19:19 nact EleutherAI/pythia-410m
+19:55 nact gpt2-large
+19:55 nact EleutherAI/pythia-70m
+19:55 nact EleutherAI/pythia-160m
+19:55 nact EleutherAI/pythia-410m
+done EleutherAI/pythia-1b
+20:02 nact EleutherAI/pythia-1b
+done EleutherAI/pythia-1.4b
+20:12 nact EleutherAI/pythia-1.4b
+done EleutherAI/pythia-2.8b
+20:30 nact EleutherAI/pythia-2.8b
+done /home/user/ft/pythia-410m-promise-ep1
+20:33 nact /home/user/ft/pythia-410m-promise-ep1
+done /home/user/ft/pythia-410m-promise-ep3
+20:36 nact /home/user/ft/pythia-410m-promise-ep3
+done /home/user/ft/pythia410m-s13-ep1
+20:40 nact /home/user/ft/pythia410m-s13-ep1
+done /home/user/ft/pythia410m-ordered-ep1
+20:44 nact /home/user/ft/pythia410m-ordered-ep1
+done /home/user/ft/qwen05b-s7-ep1
+20:47 nact /home/user/ft/qwen05b-s7-ep1
+done allenai/OLMo-2-0425-1B
+20:52 nact allenai/OLMo-2-0425-1B
+done Qwen/Qwen2.5-0.5B
+20:55 nact Qwen/Qwen2.5-0.5B
+done Qwen/Qwen2.5-1.5B
+21:01 nact Qwen/Qwen2.5-1.5B
+done HuggingFaceTB/SmolLM2-1.7B
+21:07 nact HuggingFaceTB/SmolLM2-1.7B
+done Qwen/Qwen2.5-3B
+21:16 nact Qwen/Qwen2.5-3B
+RuntimeError: Task error: File reconstruction error: IO Error: No space left on device (os error 28)
+    raise OSError(
+OSError: Can't load the model for 'bigcode/starcoder2-3b'. If you were trying to load it from 'https://huggingface.co/models', make sure you don't have a local directory with the same name. Otherwise, make sure 'bigcode/starcoder2-3b' is the correct path to a directory containing a file named pytorch_model.bin.
+21:18 nact bigcode/starcoder2-3b
+done text pythia-1b-gguf-q4 7062
+done pythia-1b-gguf-q4

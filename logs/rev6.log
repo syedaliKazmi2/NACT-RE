@@ -1,0 +1,23 @@
+done /home/user/ft/ctl-mix40k 79 s
+done /home/user/ft/ctl-mix40k
+00:39 mix40k done
+done bigcode/starcoder2-3b
+00:44 star done
+AttributeError: 'Pandas' object has no attribute 'set'
+00:45 olmo7 done
+AttributeError: 'Pandas' object has no attribute 'set'
+00:45 qwen7 done
+00:51 olmo7 done
+00:51 qwen7 done
+done allenai/OLMo-2-1124-7B
+01:14 olmo7 done
+01:32 olmo7 done
+done Qwen/Qwen2.5-7B
+02:00 qwen7 done
+saved /home/user/ft/ctl-mix150k {'mode': 'mix', 'base': 'EleutherAI/pythia-410m', 'bg_tokens': 150103, 'bench_tokens': 7594, 'n_sequences': 1040}
+done /home/user/ft/ctl-mix150k 99 s
+done /home/user/ft/ctl-mix150k
+02:53 mix150k done
+done HuggingFaceTB/SmolLM2-1.7B
+03:10 arff2 smollm2
+ALLDONE_REV9

@@ -1,0 +1,156 @@
+control            Ctrl A: Pythia-410M, seed 7, 1 ep  Ctrl B: Pythia-410M, seed 7, 3 ep  Ctrl C: Pythia-410M, seed 13, 1 ep  Ctrl D: Pythia-410M, file order, 1 ep  Ctrl E: Qwen2.5-0.5B, seed 7, 1 ep  Ctrl F: random labels  Ctrl G: other RE data (domain)  Ctrl H: text only  Ctrl I: project-disjoint split  Ctrl J: mixed corpus, 40k bg tokens  Ctrl K: mixed corpus, 150k bg tokens
+detector                                                                                                                                                                                                                                                                                                                                                                                   
+Loss                                           0.864                              0.983                               0.868                                  0.810                               0.894                  0.861                           0.493              0.889                           0.969                                0.832                                 0.840
+Min-K%                                         0.847                              0.960                               0.842                                  0.785                               0.875                  0.852                           0.502              0.864                           0.933                                0.812                                 0.829
+Min-K%++                                       0.792                              0.887                               0.825                                  0.786                               0.794                  0.814                           0.499              0.825                           0.857                                0.829                                 0.840
+Reference ratio                                0.842                              0.960                               0.855                                  0.859                               0.855                  0.843                           0.504              0.832                           0.961                                0.865                                 0.852
+Suffix completion                              0.773                              0.954                               0.777                                  0.729                               0.823                  0.775                           0.507              0.788                           0.863                                0.765                                 0.718
+Twin gap                                       0.606                              0.661                               0.615                                  0.588                               0.583                  0.608                           0.501              0.600                           0.637                                0.625                                 0.639
+zlib ratio                                     0.856                              0.989                               0.852                                  0.820                               0.911                  0.858                           0.515              0.860                           0.945                                0.846                                 0.834
+control            Ctrl A: Pythia-410M, seed 7, 1 ep  Ctrl B: Pythia-410M, seed 7, 3 ep  Ctrl C: Pythia-410M, seed 13, 1 ep  Ctrl D: Pythia-410M, file order, 1 ep  Ctrl E: Qwen2.5-0.5B, seed 7, 1 ep  Ctrl F: random labels  Ctrl G: other RE data (domain)  Ctrl H: text only  Ctrl I: project-disjoint split  Ctrl J: mixed corpus, 40k bg tokens  Ctrl K: mixed corpus, 150k bg tokens
+detector                                                                                                                                                                                                                                                                                                                                                                                   
+Loss                                           0.438                              0.897                               0.383                                  0.342                               0.548                  0.317                           0.043              0.367                           0.826                                0.342                                 0.331
+Min-K%                                         0.377                              0.794                               0.372                                  0.342                               0.438                  0.402                           0.071              0.399                           0.649                                0.363                                 0.384
+Min-K%++                                       0.327                              0.715                               0.344                                  0.242                               0.516                  0.356                           0.043              0.327                           0.493                                0.416                                 0.431
+Reference ratio                                0.335                              0.733                               0.298                                  0.274                               0.274                  0.285                           0.039              0.242                           0.754                                0.331                                 0.256
+Suffix completion                              0.277                              0.782                               0.264                                  0.217                               0.349                  0.154                           0.043              0.196                           0.439                                0.207                                 0.173
+Twin gap                                       0.117                              0.167                               0.128                                  0.114                               0.114                  0.142                           0.071              0.082                           0.109                                0.160                                 0.110
+zlib ratio                                     0.367                              0.943                               0.383                                  0.317                               0.591                  0.310                           0.057              0.327                           0.775                                0.388                                 0.345
+                                    model    n  acc_o  acc_t  mf1_o  n_classes_pred  pacost_p  acc_seen  acc_unseen  acc_seen_twin  acc_seen_before  acc_unseen_before    did  did_lo  did_hi  pacost_p_bh
+0                            Qwen2.5-0.5B  625  0.043  0.059  0.013               2     1.000       NaN         NaN            NaN              NaN                NaN    NaN     NaN     NaN        1.000
+1       Ctrl A: Pythia-410M, seed 7, 1 ep  625  0.365  0.365  0.117               4     0.041     0.405       0.347          0.405            0.429              0.415  0.044  -0.058   0.135        0.082
+2                           StarCoder2-3B  625  0.408  0.408  0.048               1     0.002       NaN         NaN            NaN              NaN                NaN    NaN     NaN     NaN        0.007
+3                               OLMo-2-7B  625  0.406  0.406  0.048               2     0.005       NaN         NaN            NaN              NaN                NaN    NaN     NaN     NaN        0.012
+4                             Pythia-2.8B  625  0.408  0.408  0.048               1     0.232       NaN         NaN            NaN              NaN                NaN    NaN     NaN     NaN        0.418
+5                            SmolLM2-1.7B  625  0.408  0.408  0.048               1     0.999       NaN         NaN            NaN              NaN                NaN    NaN     NaN     NaN        1.000
+6                              Qwen2.5-3B  625  0.411  0.410  0.059               4     1.000       NaN         NaN            NaN              NaN                NaN    NaN     NaN     NaN        1.000
+7          Ctrl G: other RE data (domain)  625  0.149  0.131  0.032               2     0.000       NaN         NaN            NaN              NaN                NaN    NaN     NaN     NaN        0.000
+8                               OLMo-2-1B  625  0.288  0.317  0.043               2     1.000       NaN         NaN            NaN              NaN                NaN    NaN     NaN     NaN        1.000
+9                            Qwen2.5-1.5B  625  0.408  0.408  0.048               1     0.041       NaN         NaN            NaN              NaN                NaN    NaN     NaN     NaN        0.082
+10     Ctrl E: Qwen2.5-0.5B, seed 7, 1 ep  625  0.424  0.410  0.167               5     0.000     0.449       0.429          0.432            0.048              0.037  0.010  -0.082   0.088        0.000
+11                            Pythia-410M  625  0.408  0.408  0.048               2     1.000       NaN         NaN            NaN              NaN                NaN    NaN     NaN     NaN        1.000
+12                             Qwen2.5-7B  625  0.408  0.408  0.048               1     0.467       NaN         NaN            NaN              NaN                NaN    NaN     NaN     NaN        0.764
+13                  Ctrl F: random labels  625  0.408  0.408  0.048               1     0.911     0.432       0.415          0.432            0.429              0.415  0.003   0.000   0.010        1.000
+14     Ctrl C: Pythia-410M, seed 13, 1 ep  625  0.106  0.106  0.016               1     0.000     0.082       0.102          0.082            0.420              0.424 -0.016  -0.108   0.056        0.000
+15                            Pythia-1.4B  625  0.398  0.402  0.064               3     0.753       NaN         NaN            NaN              NaN                NaN    NaN     NaN     NaN        1.000
+16      Ctrl B: Pythia-410M, seed 7, 3 ep  625  0.739  0.718  0.591              12     0.000     0.861       0.639          0.833            0.429              0.415  0.207   0.132   0.292        0.000
+17  Ctrl D: Pythia-410M, file order, 1 ep  625  0.427  0.386  0.152               6     0.000     0.446       0.415          0.429            0.429              0.415  0.017  -0.046   0.101        0.001
+                                    model  n_canary  canary_orig_side  agree_orig_side  p_vs_agree
+0                            Qwen2.5-0.5B        30             0.367            0.590       0.996
+1       Ctrl A: Pythia-410M, seed 7, 1 ep        30             0.567            0.701       0.962
+2                           StarCoder2-3B        30             0.733            0.416       0.000
+3                               OLMo-2-7B        30             0.733            0.418       0.000
+4                             Pythia-2.8B        30             0.733            0.416       0.000
+5                            SmolLM2-1.7B        30             0.733            0.416       0.000
+6                              Qwen2.5-3B        30             0.733            0.438       0.001
+7          Ctrl G: other RE data (domain)        30             0.200            0.630       1.000
+8                               OLMo-2-1B        30             0.567            0.463       0.171
+9                            Qwen2.5-1.5B        30             0.733            0.416       0.000
+10     Ctrl E: Qwen2.5-0.5B, seed 7, 1 ep        30             0.567            0.799       0.999
+11                            Pythia-410M        30             0.733            0.419       0.000
+12                             Qwen2.5-7B        30             0.733            0.416       0.000
+13                  Ctrl F: random labels        30             0.733            0.416       0.000
+14     Ctrl C: Pythia-410M, seed 13, 1 ep        30             0.267            0.584       1.000
+15                            Pythia-1.4B        30             0.667            0.434       0.009
+16      Ctrl B: Pythia-410M, seed 7, 3 ep        30             0.900            0.853       0.341
+17  Ctrl D: Pythia-410M, file order, 1 ep        30             0.400            0.738       1.000
+                   model  n_changed  assigned_recall_o  assigned_recall_t  gold_recall_o  unseen_gold_acc  chance
+0  Ctrl F: random labels        232              0.323              0.323          0.323            0.415   0.083
+          model  agreement_pred  acc_firsttoken  acc_fullseq  mf1_fullseq
+0  SmolLM2-1.7B             NaN           0.408        0.411        0.049
+                                     model             dataset        anchor  n_b  n_s   pi_b   pi_s  delta     lo     hi  p_one  p_single  mean_dlp_b  mean_dlp_s  p_holm   flag
+0       Ctrl C: Pythia-410M, seed 13, 1 ep         PROMISE_NFR  all siblings  435  331  0.834  0.782  0.052 -0.073  0.194  0.211     0.000       3.392       2.108     NaN  False
+2       Ctrl C: Pythia-410M, seed 13, 1 ep    PROMISE_NFR seen  all siblings  205  331  0.883  0.782  0.100 -0.041  0.248  0.068     0.000       4.148       2.108     NaN  False
+3       Ctrl C: Pythia-410M, seed 13, 1 ep  PROMISE_NFR unseen  all siblings  215  331  0.795  0.782  0.013 -0.110  0.152  0.402     0.000       2.742       2.108     NaN  False
+4       Ctrl C: Pythia-410M, seed 13, 1 ep                PURE  all siblings  240  331  0.408  0.782 -0.374 -0.499 -0.196  1.000     0.998      -0.507       2.108     NaN  False
+6                        Ctrl H: text only         PROMISE_NFR  all siblings  435  331  0.956  0.931  0.026 -0.033  0.123  0.194     0.000       5.859       4.344     NaN  False
+8                        Ctrl H: text only    PROMISE_NFR seen  all siblings  208  331  0.986  0.931  0.055  0.013  0.151  0.006     0.000       6.727       4.344     NaN   True
+9                        Ctrl H: text only  PROMISE_NFR unseen  all siblings  212  331  0.939  0.931  0.008 -0.061  0.104  0.360     0.000       5.169       4.344     NaN  False
+10                       Ctrl H: text only                PURE  all siblings  240  331  0.879  0.931 -0.051 -0.139  0.054  0.848     0.000       2.429       4.344     NaN  False
+12    Ctrl K: mixed corpus, 150k bg tokens         PROMISE_NFR  all siblings  435  331  0.926  0.906  0.020 -0.050  0.127  0.294     0.000       4.020       3.234     NaN  False
+14    Ctrl K: mixed corpus, 150k bg tokens    PROMISE_NFR seen  all siblings  208  331  0.971  0.906  0.065  0.008  0.174  0.014     0.000       4.883       3.234     NaN   True
+15    Ctrl K: mixed corpus, 150k bg tokens  PROMISE_NFR unseen  all siblings  212  331  0.892  0.906 -0.015 -0.098  0.098  0.600     0.000       3.247       3.234     NaN  False
+16    Ctrl K: mixed corpus, 150k bg tokens                PURE  all siblings  240  331  0.754  0.906 -0.152 -0.272 -0.016  0.982     0.000       1.363       3.234     NaN  False
+18          Ctrl G: other RE data (domain)         PROMISE_NFR  all siblings  435  331  0.444  0.746 -0.303 -0.522 -0.040  0.987     0.992      -0.105       2.341     NaN  False
+20          Ctrl G: other RE data (domain)                PURE  all siblings  240  331  0.392  0.746 -0.355 -0.536 -0.089  0.995     1.000      -0.311       2.341     NaN  False
+22                             Pythia-160M         PROMISE_NFR  all siblings  435  331  0.372  0.257  0.116  0.032  0.197  0.004     1.000      -1.873      -3.055   0.052  False
+24                             Pythia-160M                PURE  all siblings  240  331  0.371  0.257  0.114  0.024  0.188  0.007     1.000      -2.114      -3.055   0.105  False
+26                            SmolLM2-1.7B         PROMISE_NFR  all siblings  435  331  0.156  0.308 -0.152 -0.313 -0.020  0.988     1.000      -3.352      -0.712   1.000  False
+28                            SmolLM2-1.7B                PURE  all siblings  240  331  0.308  0.308  0.000 -0.155  0.123  0.476     1.000      -1.087      -0.712   1.000  False
+30                   Ctrl F: random labels         PROMISE_NFR  all siblings  435  331  0.938  0.761  0.177  0.030  0.358  0.005     0.000       4.257       1.986     NaN   True
+32                   Ctrl F: random labels    PROMISE_NFR seen  all siblings  208  331  0.981  0.761  0.219  0.077  0.398  0.000     0.000       5.111       1.986     NaN   True
+33                   Ctrl F: random labels  PROMISE_NFR unseen  all siblings  212  331  0.910  0.761  0.149 -0.015  0.329  0.040     0.000       3.531       1.986     NaN  False
+34                   Ctrl F: random labels                PURE  all siblings  240  331  0.725  0.761 -0.036 -0.186  0.158  0.670     0.000       0.830       1.986     NaN  False
+36                             Pythia-410M         PROMISE_NFR  all siblings  435  331  0.126  0.121  0.006 -0.059  0.060  0.440     1.000      -3.131      -2.418   1.000  False
+38                             Pythia-410M                PURE  all siblings  240  331  0.212  0.121  0.092 -0.011  0.179  0.046     1.000      -1.959      -2.418   0.511  False
+40                              Qwen2.5-3B         PROMISE_NFR  all siblings  435  331  0.071  0.097 -0.025 -0.141  0.050  0.725     1.000      -5.524      -3.521   1.000  False
+42                              Qwen2.5-3B                PURE  all siblings  240  331  0.192  0.097  0.095 -0.039  0.169  0.070     1.000      -3.380      -3.521   0.705  False
+44   Ctrl D: Pythia-410M, file order, 1 ep         PROMISE_NFR  all siblings  435  331  0.892  0.876  0.016 -0.064  0.127  0.340     0.000       2.907       2.741     NaN  False
+46   Ctrl D: Pythia-410M, file order, 1 ep    PROMISE_NFR seen  all siblings  208  331  0.942  0.876  0.066  0.003  0.159  0.020     0.000       3.532       2.741     NaN   True
+47   Ctrl D: Pythia-410M, file order, 1 ep  PROMISE_NFR unseen  all siblings  212  331  0.858  0.876 -0.018 -0.107  0.091  0.588     0.000       2.419       2.741     NaN  False
+48   Ctrl D: Pythia-410M, file order, 1 ep                PURE  all siblings  240  331  0.662  0.876 -0.214 -0.307 -0.089  0.999     0.000       0.643       2.741     NaN  False
+50          Ctrl I: project-disjoint split         PROMISE_NFR  all siblings  435  331  0.653  0.647  0.006 -0.169  0.203  0.473     0.000       0.866       0.780     NaN  False
+52          Ctrl I: project-disjoint split    PROMISE_NFR seen  all siblings  172  331  0.791  0.647  0.144 -0.099  0.337  0.118     0.000       1.773       0.780     NaN  False
+53          Ctrl I: project-disjoint split  PROMISE_NFR unseen  all siblings  248  331  0.569  0.647 -0.078 -0.250  0.110  0.790     0.018       0.304       0.780     NaN  False
+54          Ctrl I: project-disjoint split                PURE  all siblings  240  331  0.454  0.647 -0.192 -0.348  0.003  0.972     0.931      -0.413       0.780     NaN  False
+56                              Pythia-70M         PROMISE_NFR  all siblings  435  331  0.423  0.414  0.009 -0.065  0.069  0.380     0.999      -1.529      -1.999   1.000  False
+58                              Pythia-70M                PURE  all siblings  240  331  0.438  0.414  0.024 -0.069  0.091  0.312     0.977      -2.379      -1.999   1.000  False
+60                            Qwen2.5-0.5B         PROMISE_NFR  all siblings  435  331  0.092  0.121 -0.029 -0.119  0.034  0.779     1.000      -3.789      -2.664   1.000  False
+62                            Qwen2.5-0.5B                PURE  all siblings  240  331  0.254  0.121  0.133 -0.001  0.218  0.026     1.000      -1.465      -2.664   0.338  False
+64                            Qwen2.5-1.5B         PROMISE_NFR  all siblings  435  331  0.117  0.239 -0.121 -0.204 -0.041  0.998     1.000      -3.596      -1.638   1.000  False
+66                            Qwen2.5-1.5B                PURE  all siblings  240  331  0.362  0.239  0.124 -0.006  0.211  0.030     1.000      -0.963      -1.638   0.360  False
+68                             Pythia-2.8B         PROMISE_NFR  all siblings  435  331  0.255  0.414 -0.159 -0.264 -0.033  0.997     1.000      -1.856      -0.646   1.000  False
+70                             Pythia-2.8B                PURE  all siblings  240  331  0.379  0.414 -0.035 -0.179  0.122  0.646     1.000      -0.909      -0.646   1.000  False
+72       Ctrl A: Pythia-410M, seed 7, 1 ep         PROMISE_NFR  all siblings  435  331  0.869  0.846  0.023 -0.086  0.156  0.332     0.000       2.484       2.515     NaN  False
+74       Ctrl A: Pythia-410M, seed 7, 1 ep    PROMISE_NFR seen  all siblings  208  331  0.923  0.846  0.077 -0.024  0.201  0.069     0.000       3.155       2.515     NaN  False
+75       Ctrl A: Pythia-410M, seed 7, 1 ep  PROMISE_NFR unseen  all siblings  212  331  0.835  0.846 -0.011 -0.125  0.131  0.559     0.000       1.883       2.515     NaN  False
+76       Ctrl A: Pythia-410M, seed 7, 1 ep                PURE  all siblings  240  331  0.529  0.846 -0.317 -0.421 -0.156  0.999     0.201       0.263       2.515     NaN  False
+78                           StarCoder2-3B         PROMISE_NFR  all siblings  435  331  0.179  0.399 -0.219 -0.364 -0.049  0.998     1.000      -3.682      -0.520   1.000  False
+80                           StarCoder2-3B                PURE  all siblings  240  331  0.300  0.399 -0.099 -0.242  0.056  0.876     1.000      -1.167      -0.520   1.000  False
+82     Ctrl J: mixed corpus, 40k bg tokens         PROMISE_NFR  all siblings  435  331  0.857  0.779  0.078 -0.072  0.312  0.236     0.000       2.640       2.062     NaN  False
+84     Ctrl J: mixed corpus, 40k bg tokens    PROMISE_NFR seen  all siblings  208  331  0.947  0.779  0.168  0.026  0.400  0.007     0.000       3.601       2.062     NaN   True
+85     Ctrl J: mixed corpus, 40k bg tokens  PROMISE_NFR unseen  all siblings  212  331  0.774  0.779 -0.006 -0.180  0.224  0.540     0.000       1.740       2.062     NaN  False
+86     Ctrl J: mixed corpus, 40k bg tokens                PURE  all siblings  240  331  0.575  0.779 -0.204 -0.425  0.071  0.936     0.012       0.209       2.062     NaN  False
+88                              gpt2-large         PROMISE_NFR  all siblings  435  331  0.108  0.160 -0.052 -0.124  0.029  0.884     1.000      -3.640      -2.088   1.000  False
+90                              gpt2-large                PURE  all siblings  240  331  0.221  0.160  0.061 -0.045  0.166  0.149     1.000      -1.892      -2.088   1.000  False
+92                             Pythia-1.4B         PROMISE_NFR  all siblings  435  331  0.161  0.169 -0.008 -0.115  0.097  0.546     1.000      -2.498      -1.817   1.000  False
+94                             Pythia-1.4B                PURE  all siblings  240  331  0.221  0.169  0.052 -0.060  0.145  0.202     1.000      -1.475      -1.817   1.000  False
+96       Ctrl B: Pythia-410M, seed 7, 3 ep         PROMISE_NFR  all siblings  435  331  0.926  0.810  0.117 -0.005  0.290  0.035     0.000       5.567       2.932     NaN  False
+98       Ctrl B: Pythia-410M, seed 7, 3 ep    PROMISE_NFR seen  all siblings  208  331  0.995  0.810  0.186  0.080  0.369  0.000     0.000       7.023       2.932     NaN   True
+99       Ctrl B: Pythia-410M, seed 7, 3 ep  PROMISE_NFR unseen  all siblings  212  331  0.873  0.810  0.063 -0.088  0.258  0.204     0.000       4.278       2.932     NaN  False
+100      Ctrl B: Pythia-410M, seed 7, 3 ep                PURE  all siblings  240  331  0.642  0.810 -0.168 -0.292  0.028  0.953     0.000       0.873       2.932     NaN  False
+102                              OLMo-2-1B         PROMISE_NFR  all siblings  435  331  0.110  0.205 -0.095 -0.150 -0.026  0.992     1.000      -3.746      -1.800   1.000  False
+104                              OLMo-2-1B                PURE  all siblings  240  331  0.283  0.205  0.078  0.005  0.138  0.018     1.000      -1.153      -1.800   0.259  False
+106                              Pythia-1B         PROMISE_NFR  all siblings  435  331  0.209  0.175  0.034 -0.083  0.150  0.275     1.000      -2.035      -2.190   1.000  False
+108                              Pythia-1B                PURE  all siblings  240  331  0.258  0.175  0.083 -0.064  0.209  0.138     1.000      -1.515      -2.190   1.000  False
+110                              OLMo-2-7B         PROMISE_NFR  all siblings  435  331  0.138  0.314 -0.176 -0.266 -0.056  0.999     1.000      -4.709      -1.069   1.000  False
+112                              OLMo-2-7B                PURE  all siblings  240  331  0.417  0.314  0.102 -0.067  0.241  0.106     0.996      -0.442      -1.069   0.958  False
+114                             Qwen2.5-7B         PROMISE_NFR  all siblings  435  331  0.177  0.326 -0.149 -0.232 -0.054  0.998     1.000      -2.863      -0.952   1.000  False
+116                             Qwen2.5-7B                PURE  all siblings  240  331  0.362  0.326  0.036 -0.092  0.178  0.294     1.000      -0.715      -0.952   1.000  False
+118     Ctrl E: Qwen2.5-0.5B, seed 7, 1 ep         PROMISE_NFR  all siblings  435  331  0.931  0.876  0.055 -0.016  0.158  0.063     0.000       4.320       3.586     NaN  False
+120     Ctrl E: Qwen2.5-0.5B, seed 7, 1 ep    PROMISE_NFR seen  all siblings  208  331  0.971  0.876  0.095  0.036  0.199  0.000     0.000       4.915       3.586     NaN   True
+121     Ctrl E: Qwen2.5-0.5B, seed 7, 1 ep  PROMISE_NFR unseen  all siblings  212  331  0.896  0.876  0.020 -0.066  0.140  0.304     0.000       3.801       3.586     NaN  False
+122     Ctrl E: Qwen2.5-0.5B, seed 7, 1 ep                PURE  all siblings  240  331  0.775  0.876 -0.101 -0.193  0.014  0.962     0.000       1.408       3.586     NaN  False
+   frac  power    n
+0  0.05    0.0  435
+1  0.10    0.0  435
+2  0.15    0.0  435
+3  0.20    0.0  435
+4  0.25    0.0  435
+5  0.30    0.0  435
+6  0.35    0.0  435
+7  0.40    0.0  435
+8  0.45    0.0  435
+9  0.50    0.0  435
+                 pair                   stat  pearson  spearman      a      b  agree
+0  hf_bf16 vs gguf_q4              o_mean_lp    0.997     0.997    NaN    NaN    NaN
+1  hf_bf16 vs gguf_q4                 o_mink    0.990     0.989    NaN    NaN    NaN
+2  hf_bf16 vs gguf_q4               o_minkpp    0.974     0.979    NaN    NaN    NaN
+3  hf_bf16 vs gguf_q4                 o_zlib    0.997     0.997    NaN    NaN    NaN
+4  hf_bf16 vs gguf_q4          o_suffix_top1    0.941     0.930    NaN    NaN    NaN
+5  hf_bf16 vs gguf_q4  twin pref PROMISE_NFR      NaN       NaN  0.577  0.579  0.935
+6  hf_bf16 vs gguf_q4         twin pref PURE      NaN       NaN  0.675  0.655  0.926
+                 pair          set    n   pi_a   pi_b  agree  spearman_dlp
+0  hf_bf16 vs gguf_q4  PROMISE_NFR  435  0.209  0.214  0.917         0.941
+1  hf_bf16 vs gguf_q4         PURE  240  0.258  0.258  0.900         0.940
+2  hf_bf16 vs gguf_q4          SIB  331  0.175  0.163  0.946         0.950
