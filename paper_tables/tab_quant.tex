@@ -1,0 +1,13 @@
+\begin{table}[!tbp]
+\centering
+\caption{Quantisation check on Pythia-1B: Spearman correlation of item scores between precisions, and agreement of the per-item twin preference.}\label{tab:quant}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Pair & Loss & Min-K\% & zlib & Suffix & Pref.\ agr.\ P & Pref.\ agr.\ U \\
+\midrule
+HF bf16 vs GGUF q4 & 1.00 & 0.99 & 1.00 & 0.93 & 0.935 & 0.926 \\
+\bottomrule
+\end{tabular}
+\end{table}

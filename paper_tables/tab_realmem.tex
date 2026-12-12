@@ -1,0 +1,20 @@
+\begin{table}[!tbp]
+\centering
+\caption{AUROC for separating items with an exact 12-gram hit in OLMo-mix-1124 (members, count in brackets) from the rest, scored by OLMo-2 models trained on that mix. With so few members the 95\% intervals are wide (typically $\pm$0.15--0.3); see the replication package.}\label{tab:realmem}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Detector & \shortstack{OLMo-2-1B\\PROMISE (10)} & \shortstack{OLMo-2-1B\\PURE (8)} & \shortstack{OLMo-2-7B\\PROMISE (10)} & \shortstack{OLMo-2-7B\\PURE (8)} \\
+\midrule
+Loss & 0.707 & 0.474 & 0.669 & 0.437 \\
+zlib ratio & 0.678 & 0.779 & 0.622 & 0.754 \\
+Min-K\% & 0.761 & 0.610 & 0.690 & 0.638 \\
+Min-K\%++ & 0.670 & 0.611 & 0.590 & 0.583 \\
+Suffix completion & 0.506 & 0.508 & 0.553 & 0.548 \\
+Reference ratio & 0.669 & 0.614 & 0.506 & 0.467 \\
+Twin neighbour & 0.624 & 0.506 & 0.491 & 0.428 \\
+Twin gap, reference-calibrated & 0.697 & 0.639 & 0.491 & 0.554 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,25 @@
+\begin{table}[!tbp]
+\centering
+\caption{Oren-style exchangeability test on the PROMISE NFR ARFF file: mean log-likelihood advantage (nats) of the canonical line order over random permutations, and one-sided $t$-test $p$ over shards. \emph{Global}: shards permuted across the whole file; \emph{within project}: lines permuted only inside each project block.}\label{tab:oren}
+\footnotesize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Global} & \multicolumn{2}{c}{Within project} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Model & Diff. & $p$ & Diff. & $p$ \\
+\midrule
+Pythia-70M & 85.23 & $<$0.001 & 23.34 & 0.040 \\
+Pythia-410M & 79.89 & $<$0.001 & 56.83 & $<$0.001 \\
+Pythia-1.4B & 70.95 & $<$0.001 & 53.55 & $<$0.001 \\
+OLMo-2-1B & 67.29 & $<$0.001 & 50.42 & $<$0.001 \\
+Qwen2.5-0.5B & 72.40 & $<$0.001 & 53.16 & $<$0.001 \\
+Qwen2.5-1.5B & 66.94 & $<$0.001 & 53.08 & $<$0.001 \\
+Qwen2.5-3B & 76.13 & $<$0.001 & 39.38 & 0.017 \\
+SmolLM2-1.7B & 74.04 & $<$0.001 & 57.07 & $<$0.001 \\
+StarCoder2-3B & 67.89 & $<$0.001 & 52.74 & $<$0.001 \\
+\midrule
+Ctrl B: 410M, s7, 3 ep & 14.27 & $<$0.001 & 10.12 & $<$0.001 \\
+Ctrl D: 410M, file order, 1 ep & 100.90 & $<$0.001 & 63.83 & $<$0.001 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,30 @@
+\begin{table*}[t]
+\centering
+\caption{Label-recall probe on the ARFF lines (first-token protocol, 12 classes). \emph{Classes}: number of distinct classes predicted. \emph{PaCoST} $p$: paired confidence test, Benjamini--Hochberg adjusted over all models. \emph{DiD}: difference-in-differences of accuracy (seen minus unseen, after minus before training) with project-clustered 95\% interval, controls only. \emph{Canary side}: share of the label canaries on which the model prefers the original label's side (F vs NFR), against the same share on non-canary items; $p$: one-sided test that canaries are more often on the original side.}\label{tab:labels3}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Model & Macro-F1 & Classes & PaCoST $p_{BH}$ & DiD [95\% CI] & Canary side & $p$ \\
+\midrule
+OLMo-2-1B & 0.043 & 2 & 1.000 & -- & 0.57 vs 0.46 & 0.171 \\
+OLMo-2-7B & 0.048 & 2 & 0.012 & -- & 0.73 vs 0.42 & $<$0.001 \\
+Pythia-1.4B & 0.064 & 3 & 1.000 & -- & 0.67 vs 0.43 & 0.009 \\
+Pythia-2.8B & 0.048 & 1 & 0.418 & -- & 0.73 vs 0.42 & $<$0.001 \\
+Pythia-410M & 0.048 & 2 & 1.000 & -- & 0.73 vs 0.42 & $<$0.001 \\
+Qwen2.5-0.5B & 0.013 & 2 & 1.000 & -- & 0.37 vs 0.59 & 0.996 \\
+Qwen2.5-1.5B & 0.048 & 1 & 0.082 & -- & 0.73 vs 0.42 & $<$0.001 \\
+Qwen2.5-3B & 0.059 & 4 & 1.000 & -- & 0.73 vs 0.44 & 0.001 \\
+Qwen2.5-7B & 0.048 & 1 & 0.764 & -- & 0.73 vs 0.42 & $<$0.001 \\
+SmolLM2-1.7B & 0.048 & 1 & 1.000 & -- & 0.73 vs 0.42 & $<$0.001 \\
+StarCoder2-3B & 0.048 & 1 & 0.007 & -- & 0.73 vs 0.42 & $<$0.001 \\
+Ctrl A: 410M, s7 & 0.117 & 4 & 0.082 & 0.044 [$-$0.06, 0.14] & 0.57 vs 0.70 & 0.962 \\
+Ctrl B: 410M, s7, 3 ep & 0.591 & 12 & $<$0.001 & 0.207 [0.13, 0.29] & 0.90 vs 0.85 & 0.341 \\
+Ctrl C: 410M, s13 & 0.016 & 1 & $<$0.001 & $-$0.016 [$-$0.11, 0.06] & 0.27 vs 0.58 & 1.000 \\
+Ctrl D: 410M, file order & 0.152 & 6 & $<$0.001 & 0.017 [$-$0.05, 0.10] & 0.40 vs 0.74 & 1.000 \\
+Ctrl E: Qwen 0.5B, s7 & 0.167 & 5 & $<$0.001 & 0.010 [$-$0.08, 0.09] & 0.57 vs 0.80 & 0.999 \\
+Ctrl F: random labels & 0.048 & 1 & 1.000 & 0.003 [0.00, 0.01] & 0.73 vs 0.42 & $<$0.001 \\
+Ctrl G: domain (other RE data) & 0.032 & 2 & $<$0.001 & -- & 0.20 vs 0.63 & 1.000 \\
+\bottomrule
+\end{tabular}
+\end{table*}

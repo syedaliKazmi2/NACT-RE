@@ -1,0 +1,20 @@
+\begin{table}[!tbp]
+\centering
+\caption{Item-level AUROC on the positive controls (A = Pythia-410M, seed 7, 1 ep; B = Pythia-410M, seed 7, 3 ep; C = Pythia-410M, seed 13, 1 ep; D = Pythia-410M, file order, 1 ep; E = Qwen2.5-0.5B, seed 7, 1 ep). Bold: best detector per control; $^{\dagger}$: not significantly different from the best (DeLong, $p\geq0.05$). 562 items per control, about half of them seen in training. 95\% bootstrap intervals are in the replication package.}\label{tab:control}
+\footnotesize
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Detector & A & B & C & D & E \\
+\midrule
+Loss & \textbf{0.864} & 0.983$^{\dagger}$ & \textbf{0.868} & 0.810 & 0.894$^{\dagger}$ \\
+zlib ratio & 0.856$^{\dagger}$ & \textbf{0.989} & 0.852$^{\dagger}$ & 0.820 & \textbf{0.911} \\
+Min-K\% & 0.847$^{\dagger}$ & 0.960 & 0.842 & 0.785 & 0.875 \\
+Min-K\%++ & 0.792 & 0.887 & 0.825 & 0.786 & 0.794 \\
+Suffix completion & 0.773 & 0.954 & 0.777 & 0.729 & 0.823 \\
+Reference ratio & 0.842$^{\dagger}$ & 0.960 & 0.855$^{\dagger}$ & \textbf{0.859} & 0.855 \\
+Twin neighbour & 0.606 & 0.661 & 0.615 & 0.588 & 0.583 \\
+Twin gap, reference-calibrated & 0.584 & 0.649 & 0.613 & 0.560 & 0.560 \\
+Neighbourhood (Mattern) & 0.795 & 0.864 & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

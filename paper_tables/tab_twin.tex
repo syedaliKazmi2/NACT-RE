@@ -1,0 +1,35 @@
+\begin{table*}[t]
+\centering
+\caption{Dataset-level twin tests. \emph{Pref.}: share of items whose original wording the model finds more likely than its twin, with a one-sided sign test against 50\% (the naive test). \emph{Excess}: difference in that share between the model and the nearest-size Pythia reference (named in brackets). \emph{Flag}: the calibrated test fires only if the excess over \emph{every} Pythia reference exceeds the largest excess seen between two Pythia models and every McNemar $p<0.05$. $^{*}$Leave-one-out: the Pythia model is tested against the other Pythia models only. Items with at least one edit: PROMISE 598, PURE 554.}\label{tab:twin}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lcccc@{\quad}cccc@{}}
+\toprule
+ & \multicolumn{4}{c}{PROMISE NFR} & \multicolumn{4}{c}{PURE (XML subset)} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Model & Pref. & $p$ & Excess & Flag & Pref. & $p$ & Excess & Flag \\
+\midrule
+Pythia-70M & 50.5\% & 0.419 & $-$0.038 (160M) & no$^{*}$ & 48.9\% & 0.710 & $-$0.040 (160M) & no$^{*}$ \\
+Pythia-160M & 54.3\% & 0.018 & 0.038 (70M) & no$^{*}$ & 52.9\% & 0.094 & 0.040 (70M) & no$^{*}$ \\
+Pythia-410M & 52.3\% & 0.135 & $-$0.054 (1B) & no$^{*}$ & 61.7\% & $<$0.001 & $-$0.058 (1B) & no$^{*}$ \\
+Pythia-1B & 57.7\% & $<$0.001 & 0.013 (1.4B) & no$^{*}$ & 67.5\% & $<$0.001 & 0.081 (1.4B) & no$^{*}$ \\
+Pythia-1.4B & 56.4\% & 0.001 & $-$0.013 (1B) & no$^{*}$ & 59.4\% & $<$0.001 & $-$0.081 (1B) & no$^{*}$ \\
+Pythia-2.8B & 62.4\% & $<$0.001 & 0.060 (1.4B) & no$^{*}$ & 69.5\% & $<$0.001 & 0.101 (1.4B) & no$^{*}$ \\
+\midrule
+OLMo-2-1B & 52.5\% & 0.118 & $-$0.038 (1.4B) & no & 68.1\% & $<$0.001 & 0.087 (1.4B) & no \\
+OLMo-2-7B & 53.0\% & 0.076 & $-$0.094 (2.8B) & no & 74.5\% & $<$0.001 & 0.051 (2.8B) & no \\
+Qwen2.5-0.5B & 54.8\% & 0.010 & 0.025 (410M) & no & 66.2\% & $<$0.001 & 0.045 (410M) & no \\
+Qwen2.5-1.5B & 56.0\% & 0.002 & $-$0.003 (1.4B) & no & 67.3\% & $<$0.001 & 0.079 (1.4B) & no \\
+Qwen2.5-3B & 44.5\% & 0.997 & $-$0.179 (2.8B) & no & 47.5\% & 0.891 & $-$0.220 (2.8B) & no \\
+Qwen2.5-7B & 59.4\% & $<$0.001 & $-$0.030 (2.8B) & no & 70.8\% & $<$0.001 & 0.013 (2.8B) & no \\
+SmolLM2-1.7B & 54.0\% & 0.027 & $-$0.023 (1.4B) & no & 63.2\% & $<$0.001 & 0.038 (1.4B) & no \\
+StarCoder2-3B & 59.4\% & $<$0.001 & $-$0.030 (2.8B) & no & 65.2\% & $<$0.001 & $-$0.043 (2.8B) & no \\
+\midrule
+Ctrl A: 410M, s7, 1 ep & 95.2\% & $<$0.001 & 0.428 (410M) & yes & 72.7\% & $<$0.001 & 0.110 (410M) & no \\
+Ctrl B: 410M, s7, 3 ep & 96.7\% & $<$0.001 & 0.443 (410M) & yes & 78.0\% & $<$0.001 & 0.162 (410M) & no \\
+Ctrl C: 410M, s13, 1 ep & 93.1\% & $<$0.001 & 0.408 (410M) & yes & 65.7\% & $<$0.001 & 0.040 (410M) & no \\
+Ctrl D: 410M, file order, 1 ep & 95.0\% & $<$0.001 & 0.426 (410M) & yes & 82.3\% & $<$0.001 & 0.206 (410M) & no \\
+Ctrl E: Qwen 0.5B, s7, 1 ep & 97.0\% & $<$0.001 & 0.446 (410M) & yes & 86.5\% & $<$0.001 & 0.247 (410M) & no \\
+\bottomrule
+\end{tabular}
+\end{table*}

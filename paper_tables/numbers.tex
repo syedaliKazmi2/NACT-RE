@@ -1,0 +1,645 @@
+\newcommand{\NaccBaseMax}{0.413}
+\newcommand{\NaccOCtrlAPythiaEBAMall}{0.373}
+\newcommand{\NaccOCtrlAPythiaEBAMseen}{0.413}
+\newcommand{\NaccOCtrlAPythiaEBAMunseen}{0.355}
+\newcommand{\NaccOCtrlBPythiaEBAMall}{0.740}
+\newcommand{\NaccOCtrlBPythiaEBAMseen}{0.855}
+\newcommand{\NaccOCtrlBPythiaEBAMunseen}{0.645}
+\newcommand{\NaccOCtrlCPythiaEBAMall}{0.106}
+\newcommand{\NaccOCtrlCPythiaEBAMseen}{0.085}
+\newcommand{\NaccOCtrlCPythiaEBAMunseen}{0.099}
+\newcommand{\NaccOCtrlDPythiaEBAMall}{0.433}
+\newcommand{\NaccOCtrlDPythiaEBAMseen}{0.445}
+\newcommand{\NaccOCtrlDPythiaEBAMunseen}{0.426}
+\newcommand{\NaccOCtrlEQwenCFAFBall}{0.424}
+\newcommand{\NaccOCtrlEQwenCFAFBseen}{0.442}
+\newcommand{\NaccOCtrlEQwenCFAFBunseen}{0.436}
+\newcommand{\NaccOOLMoCBBall}{0.291}
+\newcommand{\NaccOOLMoCHBall}{0.408}
+\newcommand{\NaccOPythiaBEBall}{0.401}
+\newcommand{\NaccOPythiaCIBall}{0.409}
+\newcommand{\NaccOPythiaEBAMall}{0.409}
+\newcommand{\NaccOQwenCFAFBall}{0.045}
+\newcommand{\NaccOQwenCFBFBall}{0.409}
+\newcommand{\NaccOQwenCFDBall}{0.413}
+\newcommand{\NaccOQwenCFHBall}{0.409}
+\newcommand{\NaccOSmolLMCBHBall}{0.409}
+\newcommand{\NaccOStarCoderCDBall}{0.409}
+\newcommand{\NaccTCtrlAPythiaEBAMall}{0.373}
+\newcommand{\NaccTCtrlAPythiaEBAMseen}{0.413}
+\newcommand{\NaccTCtrlAPythiaEBAMunseen}{0.355}
+\newcommand{\NaccTCtrlBPythiaEBAMall}{0.719}
+\newcommand{\NaccTCtrlBPythiaEBAMseen}{0.827}
+\newcommand{\NaccTCtrlBPythiaEBAMunseen}{0.621}
+\newcommand{\NaccTCtrlCPythiaEBAMall}{0.106}
+\newcommand{\NaccTCtrlCPythiaEBAMseen}{0.085}
+\newcommand{\NaccTCtrlCPythiaEBAMunseen}{0.099}
+\newcommand{\NaccTCtrlDPythiaEBAMall}{0.389}
+\newcommand{\NaccTCtrlDPythiaEBAMseen}{0.428}
+\newcommand{\NaccTCtrlDPythiaEBAMunseen}{0.362}
+\newcommand{\NaccTCtrlEQwenCFAFBall}{0.409}
+\newcommand{\NaccTCtrlEQwenCFAFBseen}{0.424}
+\newcommand{\NaccTCtrlEQwenCFAFBunseen}{0.418}
+\newcommand{\NaccTOLMoCBBall}{0.321}
+\newcommand{\NaccTOLMoCHBall}{0.408}
+\newcommand{\NaccTPythiaBEBall}{0.404}
+\newcommand{\NaccTPythiaCIBall}{0.409}
+\newcommand{\NaccTPythiaEBAMall}{0.409}
+\newcommand{\NaccTQwenCFAFBall}{0.062}
+\newcommand{\NaccTQwenCFBFBall}{0.409}
+\newcommand{\NaccTQwenCFDBall}{0.411}
+\newcommand{\NaccTQwenCFHBall}{0.409}
+\newcommand{\NaccTSmolLMCBHBall}{0.409}
+\newcommand{\NaccTStarCoderCDBall}{0.409}
+\newcommand{\NaucALoss}{0.864}
+\newcommand{\NaucAMat}{0.795}
+\newcommand{\NaucAMink}{0.847}
+\newcommand{\NaucAMinkpp}{0.792}
+\newcommand{\NaucARctt}{0.584}
+\newcommand{\NaucARef}{0.842}
+\newcommand{\NaucASuffix}{0.773}
+\newcommand{\NaucATwin}{0.606}
+\newcommand{\NaucAZlib}{0.856}
+\newcommand{\NaucBLoss}{0.983}
+\newcommand{\NaucBMat}{0.864}
+\newcommand{\NaucBMink}{0.960}
+\newcommand{\NaucBMinkpp}{0.887}
+\newcommand{\NaucBRctt}{0.649}
+\newcommand{\NaucBRef}{0.960}
+\newcommand{\NaucBSuffix}{0.954}
+\newcommand{\NaucBTwin}{0.661}
+\newcommand{\NaucBZlib}{0.989}
+\newcommand{\NaucCLoss}{0.868}
+\newcommand{\NaucCMink}{0.842}
+\newcommand{\NaucCMinkpp}{0.825}
+\newcommand{\NaucCRctt}{0.613}
+\newcommand{\NaucCRef}{0.855}
+\newcommand{\NaucCSuffix}{0.777}
+\newcommand{\NaucCTwin}{0.615}
+\newcommand{\NaucCZlib}{0.852}
+\newcommand{\NaucDLoss}{0.810}
+\newcommand{\NaucDMink}{0.785}
+\newcommand{\NaucDMinkpp}{0.786}
+\newcommand{\NaucDRctt}{0.560}
+\newcommand{\NaucDRef}{0.859}
+\newcommand{\NaucDSuffix}{0.729}
+\newcommand{\NaucDTwin}{0.588}
+\newcommand{\NaucDZlib}{0.820}
+\newcommand{\NaucELoss}{0.894}
+\newcommand{\NaucEMink}{0.875}
+\newcommand{\NaucEMinkpp}{0.794}
+\newcommand{\NaucERctt}{0.560}
+\newcommand{\NaucERef}{0.855}
+\newcommand{\NaucESuffix}{0.823}
+\newcommand{\NaucETwin}{0.583}
+\newcommand{\NaucEZlib}{0.911}
+\newcommand{\NbandPROMISE}{0.119}
+\newcommand{\NbandPURE}{0.206}
+\newcommand{\NblpASeen}{$-$4.548}
+\newcommand{\NblpAUnseen}{$-$4.523}
+\newcommand{\NblpBSeen}{$-$4.548}
+\newcommand{\NblpBUnseen}{$-$4.523}
+\newcommand{\NblpCSeen}{$-$4.542}
+\newcommand{\NblpCUnseen}{$-$4.530}
+\newcommand{\NblpDSeen}{$-$4.548}
+\newcommand{\NblpDUnseen}{$-$4.523}
+\newcommand{\NblpESeen}{$-$4.363}
+\newcommand{\NblpEUnseen}{$-$4.311}
+\newcommand{\NbprefASeen}{50.9\%}
+\newcommand{\NbprefAUnseen}{52.3\%}
+\newcommand{\NbprefBSeen}{50.9\%}
+\newcommand{\NbprefBUnseen}{52.3\%}
+\newcommand{\NbprefCSeen}{50.4\%}
+\newcommand{\NbprefCUnseen}{52.9\%}
+\newcommand{\NbprefDSeen}{50.9\%}
+\newcommand{\NbprefDUnseen}{52.3\%}
+\newcommand{\NbprefESeen}{50.9\%}
+\newcommand{\NbprefEUnseen}{57.3\%}
+\newcommand{\NcFlagPROMISE}{5}
+\newcommand{\NcFlagPURE}{0}
+\newcommand{\NcbMaxPROMISE}{0.443}
+\newcommand{\NcbMaxPURE}{0.206}
+\newcommand{\NcbMinPROMISE}{0.408}
+\newcommand{\NcbMinPURE}{0.040}
+\newcommand{\NciALoss}{[0.833, 0.892]}
+\newcommand{\NciAMat}{[0.757, 0.831]}
+\newcommand{\NciAMink}{[0.814, 0.877]}
+\newcommand{\NciAMinkpp}{[0.753, 0.830]}
+\newcommand{\NciARctt}{[0.534, 0.627]}
+\newcommand{\NciARef}{[0.810, 0.872]}
+\newcommand{\NciASuffix}{[0.732, 0.812]}
+\newcommand{\NciATwin}{[0.560, 0.653]}
+\newcommand{\NciAZlib}{[0.826, 0.886]}
+\newcommand{\NciBLoss}{[0.976, 0.990]}
+\newcommand{\NciBMat}{[0.832, 0.894]}
+\newcommand{\NciBMink}{[0.943, 0.974]}
+\newcommand{\NciBMinkpp}{[0.856, 0.916]}
+\newcommand{\NciBRctt}{[0.603, 0.695]}
+\newcommand{\NciBRef}{[0.944, 0.974]}
+\newcommand{\NciBSuffix}{[0.938, 0.969]}
+\newcommand{\NciBTwin}{[0.615, 0.705]}
+\newcommand{\NciBZlib}{[0.983, 0.994]}
+\newcommand{\NciCLoss}{[0.837, 0.898]}
+\newcommand{\NciCMink}{[0.809, 0.872]}
+\newcommand{\NciCMinkpp}{[0.791, 0.858]}
+\newcommand{\NciCRctt}{[0.568, 0.659]}
+\newcommand{\NciCRef}{[0.823, 0.883]}
+\newcommand{\NciCSuffix}{[0.741, 0.815]}
+\newcommand{\NciCTwin}{[0.567, 0.662]}
+\newcommand{\NciCZlib}{[0.820, 0.881]}
+\newcommand{\NciDLoss}{[0.775, 0.843]}
+\newcommand{\NciDMink}{[0.747, 0.823]}
+\newcommand{\NciDMinkpp}{[0.745, 0.823]}
+\newcommand{\NciDRctt}{[0.516, 0.608]}
+\newcommand{\NciDRef}{[0.828, 0.888]}
+\newcommand{\NciDSuffix}{[0.685, 0.766]}
+\newcommand{\NciDTwin}{[0.543, 0.634]}
+\newcommand{\NciDZlib}{[0.784, 0.850]}
+\newcommand{\NciELoss}{[0.868, 0.920]}
+\newcommand{\NciEMink}{[0.845, 0.905]}
+\newcommand{\NciEMinkpp}{[0.754, 0.830]}
+\newcommand{\NciERctt}{[0.512, 0.606]}
+\newcommand{\NciERef}{[0.823, 0.884]}
+\newcommand{\NciESuffix}{[0.789, 0.855]}
+\newcommand{\NciETwin}{[0.536, 0.628]}
+\newcommand{\NciEZlib}{[0.887, 0.934]}
+\newcommand{\NclpASeen}{$-$2.515}
+\newcommand{\NclpAUnseen}{$-$3.694}
+\newcommand{\NclpBSeen}{$-$1.446}
+\newcommand{\NclpBUnseen}{$-$3.853}
+\newcommand{\NclpCSeen}{$-$2.458}
+\newcommand{\NclpCUnseen}{$-$3.622}
+\newcommand{\NclpDSeen}{$-$2.754}
+\newcommand{\NclpDUnseen}{$-$3.682}
+\newcommand{\NclpESeen}{$-$1.998}
+\newcommand{\NclpEUnseen}{$-$3.290}
+\newcommand{\NcprefASeen}{96.8\%}
+\newcommand{\NcprefAUnseen}{94.0\%}
+\newcommand{\NcprefBSeen}{100.0\%}
+\newcommand{\NcprefBUnseen}{94.0\%}
+\newcommand{\NcprefCSeen}{96.5\%}
+\newcommand{\NcprefCUnseen}{91.1\%}
+\newcommand{\NcprefDSeen}{96.8\%}
+\newcommand{\NcprefDUnseen}{93.6\%}
+\newcommand{\NcprefESeen}{97.9\%}
+\newcommand{\NcprefEUnseen}{96.8\%}
+\newcommand{\NdlALoss}{1.000}
+\newcommand{\NdlAMat}{$<$0.001}
+\newcommand{\NdlAMink}{0.123}
+\newcommand{\NdlAMinkpp}{$<$0.001}
+\newcommand{\NdlARctt}{$<$0.001}
+\newcommand{\NdlARef}{0.232}
+\newcommand{\NdlASuffix}{$<$0.001}
+\newcommand{\NdlATwin}{$<$0.001}
+\newcommand{\NdlAZlib}{0.567}
+\newcommand{\NdlBLoss}{0.060}
+\newcommand{\NdlBMat}{$<$0.001}
+\newcommand{\NdlBMink}{$<$0.001}
+\newcommand{\NdlBMinkpp}{$<$0.001}
+\newcommand{\NdlBRctt}{$<$0.001}
+\newcommand{\NdlBRef}{$<$0.001}
+\newcommand{\NdlBSuffix}{$<$0.001}
+\newcommand{\NdlBTwin}{$<$0.001}
+\newcommand{\NdlBZlib}{1.000}
+\newcommand{\NdlCLoss}{1.000}
+\newcommand{\NdlCMink}{0.010}
+\newcommand{\NdlCMinkpp}{0.008}
+\newcommand{\NdlCRctt}{$<$0.001}
+\newcommand{\NdlCRef}{0.500}
+\newcommand{\NdlCSuffix}{$<$0.001}
+\newcommand{\NdlCTwin}{$<$0.001}
+\newcommand{\NdlCZlib}{0.218}
+\newcommand{\NdlDLoss}{0.036}
+\newcommand{\NdlDMink}{0.001}
+\newcommand{\NdlDMinkpp}{$<$0.001}
+\newcommand{\NdlDRctt}{$<$0.001}
+\newcommand{\NdlDRef}{1.000}
+\newcommand{\NdlDSuffix}{$<$0.001}
+\newcommand{\NdlDTwin}{$<$0.001}
+\newcommand{\NdlDZlib}{0.029}
+\newcommand{\NdlELoss}{0.074}
+\newcommand{\NdlEMink}{0.003}
+\newcommand{\NdlEMinkpp}{$<$0.001}
+\newcommand{\NdlERctt}{$<$0.001}
+\newcommand{\NdlERef}{$<$0.001}
+\newcommand{\NdlESuffix}{$<$0.001}
+\newcommand{\NdlETwin}{$<$0.001}
+\newcommand{\NdlEZlib}{1.000}
+\newcommand{\NexBasePROMISECtrlA}{0.428}
+\newcommand{\NexBasePROMISECtrlB}{0.443}
+\newcommand{\NexBasePROMISECtrlC}{0.408}
+\newcommand{\NexBasePROMISECtrlD}{0.426}
+\newcommand{\NexBasePROMISECtrlE}{0.421}
+\newcommand{\NexBasePURECtrlA}{0.110}
+\newcommand{\NexBasePURECtrlB}{0.162}
+\newcommand{\NexBasePURECtrlC}{0.040}
+\newcommand{\NexBasePURECtrlD}{0.206}
+\newcommand{\NexBasePURECtrlE}{0.202}
+\newcommand{\NexNearPROMISECtrlA}{0.428}
+\newcommand{\NexNearPROMISECtrlB}{0.443}
+\newcommand{\NexNearPROMISECtrlC}{0.408}
+\newcommand{\NexNearPROMISECtrlD}{0.426}
+\newcommand{\NexNearPROMISECtrlE}{0.446}
+\newcommand{\NexNearPROMISEOLMoCBB}{$-$0.038}
+\newcommand{\NexNearPROMISEOLMoCHB}{$-$0.094}
+\newcommand{\NexNearPROMISEQwenCFAFB}{0.025}
+\newcommand{\NexNearPROMISEQwenCFBFB}{$-$0.003}
+\newcommand{\NexNearPROMISEQwenCFDB}{$-$0.179}
+\newcommand{\NexNearPROMISEQwenCFHB}{$-$0.030}
+\newcommand{\NexNearPROMISESmolLMCBHB}{$-$0.023}
+\newcommand{\NexNearPROMISEStarCoderCDB}{$-$0.030}
+\newcommand{\NexNearPURECtrlA}{0.110}
+\newcommand{\NexNearPURECtrlB}{0.162}
+\newcommand{\NexNearPURECtrlC}{0.040}
+\newcommand{\NexNearPURECtrlD}{0.206}
+\newcommand{\NexNearPURECtrlE}{0.247}
+\newcommand{\NexNearPUREOLMoCBB}{0.087}
+\newcommand{\NexNearPUREOLMoCHB}{0.051}
+\newcommand{\NexNearPUREQwenCFAFB}{0.045}
+\newcommand{\NexNearPUREQwenCFBFB}{0.079}
+\newcommand{\NexNearPUREQwenCFDB}{$-$0.220}
+\newcommand{\NexNearPUREQwenCFHB}{0.013}
+\newcommand{\NexNearPURESmolLMCBHB}{0.038}
+\newcommand{\NexNearPUREStarCoderCDB}{$-$0.043}
+\newcommand{\NlooBandPROMISE}{0.119}
+\newcommand{\NlooBandPURE}{0.206}
+\newcommand{\NlooBigBandPROMISE}{0.072}
+\newcommand{\NlooBigBandPURE}{0.186}
+\newcommand{\NlooBigMinPROMISE}{0.047}
+\newcommand{\NlooBigMinPURE}{0.020}
+\newcommand{\NlooFlagsPROMISE}{0}
+\newcommand{\NlooFlagsPURE}{0}
+\newcommand{\NlooNPROMISE}{6}
+\newcommand{\NlooNPURE}{6}
+\newcommand{\NmatCtrlAPythiaEBAM}{90.1\%}
+\newcommand{\NmatCtrlBPythiaEBAM}{92.1\%}
+\newcommand{\NmatFlag}{7}
+\newcommand{\NmatMax}{69.7\%}
+\newcommand{\NmatMin}{48.0\%}
+\newcommand{\NmatN}{8}
+\newcommand{\NmatOLMoCBB}{69.7\%}
+\newcommand{\NmatPCtrlAPythiaEBAM}{$<$0.001}
+\newcommand{\NmatPCtrlBPythiaEBAM}{$<$0.001}
+\newcommand{\NmatPOLMoCBB}{$<$0.001}
+\newcommand{\NmatPPythiaBEB}{$<$0.001}
+\newcommand{\NmatPPythiaBGAM}{0.847}
+\newcommand{\NmatPPythiaBB}{$<$0.001}
+\newcommand{\NmatPPythiaEBAM}{$<$0.001}
+\newcommand{\NmatPQwenCFAFB}{$<$0.001}
+\newcommand{\NmatPQwenCFBFB}{$<$0.001}
+\newcommand{\NmatPSmolLMCBHB}{$<$0.001}
+\newcommand{\NmatPythiaBEB}{66.1\%}
+\newcommand{\NmatPythiaBGAM}{48.0\%}
+\newcommand{\NmatPythiaBB}{69.2\%}
+\newcommand{\NmatPythiaEBAM}{58.7\%}
+\newcommand{\NmatQwenCFAFB}{67.4\%}
+\newcommand{\NmatQwenCFBFB}{69.1\%}
+\newcommand{\NmatSmolLMCBHB}{69.2\%}
+\newcommand{\NmedEditsPROMISE}{3}
+\newcommand{\NmedEditsPURE}{2}
+\newcommand{\NmfBaseMax}{0.066}
+\newcommand{\NmfOCtrlAPythiaEBAMall}{0.118}
+\newcommand{\NmfOCtrlAPythiaEBAMseen}{0.134}
+\newcommand{\NmfOCtrlAPythiaEBAMunseen}{0.100}
+\newcommand{\NmfOCtrlBPythiaEBAMall}{0.585}
+\newcommand{\NmfOCtrlBPythiaEBAMseen}{0.783}
+\newcommand{\NmfOCtrlBPythiaEBAMunseen}{0.389}
+\newcommand{\NmfOCtrlCPythiaEBAMall}{0.016}
+\newcommand{\NmfOCtrlCPythiaEBAMseen}{0.013}
+\newcommand{\NmfOCtrlCPythiaEBAMunseen}{0.015}
+\newcommand{\NmfOCtrlDPythiaEBAMall}{0.154}
+\newcommand{\NmfOCtrlDPythiaEBAMseen}{0.159}
+\newcommand{\NmfOCtrlDPythiaEBAMunseen}{0.146}
+\newcommand{\NmfOCtrlEQwenCFAFBall}{0.166}
+\newcommand{\NmfOCtrlEQwenCFAFBseen}{0.181}
+\newcommand{\NmfOCtrlEQwenCFAFBunseen}{0.155}
+\newcommand{\NmfOOLMoCBBall}{0.043}
+\newcommand{\NmfOOLMoCHBall}{0.048}
+\newcommand{\NmfOPythiaBEBall}{0.066}
+\newcommand{\NmfOPythiaCIBall}{0.048}
+\newcommand{\NmfOPythiaEBAMall}{0.049}
+\newcommand{\NmfOQwenCFAFBall}{0.013}
+\newcommand{\NmfOQwenCFBFBall}{0.048}
+\newcommand{\NmfOQwenCFDBall}{0.059}
+\newcommand{\NmfOQwenCFHBall}{0.048}
+\newcommand{\NmfOSmolLMCBHBall}{0.048}
+\newcommand{\NmfOStarCoderCDBall}{0.048}
+\newcommand{\NmfTCtrlAPythiaEBAMall}{0.110}
+\newcommand{\NmfTCtrlAPythiaEBAMseen}{0.119}
+\newcommand{\NmfTCtrlAPythiaEBAMunseen}{0.102}
+\newcommand{\NmfTCtrlBPythiaEBAMall}{0.548}
+\newcommand{\NmfTCtrlBPythiaEBAMseen}{0.734}
+\newcommand{\NmfTCtrlBPythiaEBAMunseen}{0.351}
+\newcommand{\NmfTCtrlCPythiaEBAMall}{0.016}
+\newcommand{\NmfTCtrlCPythiaEBAMseen}{0.013}
+\newcommand{\NmfTCtrlCPythiaEBAMunseen}{0.015}
+\newcommand{\NmfTCtrlDPythiaEBAMall}{0.138}
+\newcommand{\NmfTCtrlDPythiaEBAMseen}{0.155}
+\newcommand{\NmfTCtrlDPythiaEBAMunseen}{0.120}
+\newcommand{\NmfTCtrlEQwenCFAFBall}{0.163}
+\newcommand{\NmfTCtrlEQwenCFAFBseen}{0.177}
+\newcommand{\NmfTCtrlEQwenCFAFBunseen}{0.150}
+\newcommand{\NmfTOLMoCBBall}{0.046}
+\newcommand{\NmfTOLMoCHBall}{0.049}
+\newcommand{\NmfTPythiaBEBall}{0.068}
+\newcommand{\NmfTPythiaCIBall}{0.048}
+\newcommand{\NmfTPythiaEBAMall}{0.048}
+\newcommand{\NmfTQwenCFAFBall}{0.019}
+\newcommand{\NmfTQwenCFBFBall}{0.048}
+\newcommand{\NmfTQwenCFDBall}{0.059}
+\newcommand{\NmfTQwenCFHBall}{0.048}
+\newcommand{\NmfTSmolLMCBHBall}{0.048}
+\newcommand{\NmfTStarCoderCDBall}{0.048}
+\newcommand{\NmkMaxA}{0.873}
+\newcommand{\NmkMaxB}{0.983}
+\newcommand{\NmkMinA}{0.756}
+\newcommand{\NmkMinB}{0.856}
+\newcommand{\NmkppMaxA}{0.815}
+\newcommand{\NmkppMaxB}{0.930}
+\newcommand{\NmkppMinA}{0.724}
+\newcommand{\NmkppMinB}{0.807}
+\newcommand{\NnArff}{625}
+\newcommand{\NnArffEV}{601}
+\newcommand{\NnArffSeenEV}{283}
+\newcommand{\NnArffSplitEV}{565}
+\newcommand{\NnArffUnseenEV}{282}
+\newcommand{\NnCalFlagPROMISE}{0}
+\newcommand{\NnCalFlagPURE}{0}
+\newcommand{\NnCalTestedPROMISE}{8}
+\newcommand{\NnCalTestedPURE}{8}
+\newcommand{\NnCleanPROMISE}{14}
+\newcommand{\NnCleanPURE}{14}
+\newcommand{\NnCtrlA}{562}
+\newcommand{\NnCtrlB}{562}
+\newcommand{\NnCtrlC}{562}
+\newcommand{\NnCtrlD}{562}
+\newcommand{\NnCtrlE}{562}
+\newcommand{\NnCtrlFlagPROMISE}{5}
+\newcommand{\NnCtrlFlagPURE}{0}
+\newcommand{\NnCtrlTestedPROMISE}{5}
+\newcommand{\NnCtrlTestedPURE}{5}
+\newcommand{\NnEVPROMISE}{598}
+\newcommand{\NnEVPURE}{554}
+\newcommand{\NnItemsPROMISE}{622}
+\newcommand{\NnItemsPURE}{603}
+\newcommand{\NnLabelBase}{11}
+\newcommand{\NnNaiveFlagPROMISE}{9}
+\newcommand{\NnNaiveFlagPURE}{11}
+\newcommand{\NnPacostBase}{3}
+\newcommand{\NnSeenA}{281}
+\newcommand{\NnSeenB}{281}
+\newcommand{\NnSeenC}{282}
+\newcommand{\NnSeenD}{281}
+\newcommand{\NnSeenE}{281}
+\newcommand{\NnSplit}{585}
+\newcommand{\NnSplitEV}{562}
+\newcommand{\NnZeroPROMISE}{24}
+\newcommand{\NnZeroPURE}{49}
+\newcommand{\NnnFlagPROMISE}{1}
+\newcommand{\NnnFlagPURE}{11}
+\newcommand{\NnnItemsPROMISE}{478}
+\newcommand{\NnnItemsPURE}{535}
+\newcommand{\NnnMaxPROMISE}{57.3\%}
+\newcommand{\NnnMaxPURE}{73.6\%}
+\newcommand{\NnnMinPROMISE}{36.8\%}
+\newcommand{\NnnMinPURE}{46.2\%}
+\newcommand{\NnnNPROMISE}{14}
+\newcommand{\NnnNPURE}{14}
+\newcommand{\NorenDGCtrlBPythiaEBAM}{14.27}
+\newcommand{\NorenDGCtrlDPythiaEBAM}{100.90}
+\newcommand{\NorenDGOLMoCBB}{67.29}
+\newcommand{\NorenDGPythiaBEB}{70.95}
+\newcommand{\NorenDGPythiaEBAM}{79.89}
+\newcommand{\NorenDGPythiaHAM}{85.23}
+\newcommand{\NorenDGQwenCFAFB}{72.40}
+\newcommand{\NorenDGQwenCFBFB}{66.94}
+\newcommand{\NorenDGQwenCFDB}{76.13}
+\newcommand{\NorenDGSmolLMCBHB}{74.04}
+\newcommand{\NorenDGStarCoderCDB}{67.89}
+\newcommand{\NorenDWCtrlBPythiaEBAM}{10.12}
+\newcommand{\NorenDWCtrlDPythiaEBAM}{63.83}
+\newcommand{\NorenDWOLMoCBB}{50.42}
+\newcommand{\NorenDWPythiaBEB}{53.55}
+\newcommand{\NorenDWPythiaEBAM}{56.83}
+\newcommand{\NorenDWPythiaHAM}{23.34}
+\newcommand{\NorenDWQwenCFAFB}{53.16}
+\newcommand{\NorenDWQwenCFBFB}{53.08}
+\newcommand{\NorenDWQwenCFDB}{39.38}
+\newcommand{\NorenDWSmolLMCBHB}{57.07}
+\newcommand{\NorenDWStarCoderCDB}{52.74}
+\newcommand{\NorenFlagG}{9}
+\newcommand{\NorenFlagW}{9}
+\newcommand{\NorenGCtrlBPythiaEBAM}{$<$0.001}
+\newcommand{\NorenGCtrlDPythiaEBAM}{$<$0.001}
+\newcommand{\NorenGOLMoCBB}{$<$0.001}
+\newcommand{\NorenGPythiaBEB}{$<$0.001}
+\newcommand{\NorenGPythiaEBAM}{$<$0.001}
+\newcommand{\NorenGPythiaHAM}{$<$0.001}
+\newcommand{\NorenGQwenCFAFB}{$<$0.001}
+\newcommand{\NorenGQwenCFBFB}{$<$0.001}
+\newcommand{\NorenGQwenCFDB}{$<$0.001}
+\newcommand{\NorenGSmolLMCBHB}{$<$0.001}
+\newcommand{\NorenGStarCoderCDB}{$<$0.001}
+\newcommand{\NorenNG}{9}
+\newcommand{\NorenNW}{9}
+\newcommand{\NorenWCtrlBPythiaEBAM}{$<$0.001}
+\newcommand{\NorenWCtrlDPythiaEBAM}{$<$0.001}
+\newcommand{\NorenWOLMoCBB}{$<$0.001}
+\newcommand{\NorenWPythiaBEB}{$<$0.001}
+\newcommand{\NorenWPythiaEBAM}{$<$0.001}
+\newcommand{\NorenWPythiaHAM}{0.040}
+\newcommand{\NorenWQwenCFAFB}{$<$0.001}
+\newcommand{\NorenWQwenCFBFB}{$<$0.001}
+\newcommand{\NorenWQwenCFDB}{0.017}
+\newcommand{\NorenWSmolLMCBHB}{$<$0.001}
+\newcommand{\NorenWStarCoderCDB}{$<$0.001}
+\newcommand{\NpBasePROMISECtrlA}{$<$0.001}
+\newcommand{\NpBasePROMISECtrlB}{$<$0.001}
+\newcommand{\NpBasePROMISECtrlC}{$<$0.001}
+\newcommand{\NpBasePROMISECtrlD}{$<$0.001}
+\newcommand{\NpBasePROMISECtrlE}{$<$0.001}
+\newcommand{\NpBasePURECtrlA}{$<$0.001}
+\newcommand{\NpBasePURECtrlB}{$<$0.001}
+\newcommand{\NpBasePURECtrlC}{0.030}
+\newcommand{\NpBasePURECtrlD}{$<$0.001}
+\newcommand{\NpBasePURECtrlE}{$<$0.001}
+\newcommand{\NpNearPROMISECtrlA}{$<$0.001}
+\newcommand{\NpNearPROMISECtrlB}{$<$0.001}
+\newcommand{\NpNearPROMISECtrlC}{$<$0.001}
+\newcommand{\NpNearPROMISECtrlD}{$<$0.001}
+\newcommand{\NpNearPROMISECtrlE}{$<$0.001}
+\newcommand{\NpNearPROMISEOLMoCBB}{0.986}
+\newcommand{\NpNearPROMISEOLMoCHB}{1.000}
+\newcommand{\NpNearPROMISEQwenCFAFB}{0.121}
+\newcommand{\NpNearPROMISEQwenCFBFB}{0.612}
+\newcommand{\NpNearPROMISEQwenCFDB}{1.000}
+\newcommand{\NpNearPROMISEQwenCFHB}{0.949}
+\newcommand{\NpNearPROMISESmolLMCBHB}{0.920}
+\newcommand{\NpNearPROMISEStarCoderCDB}{0.943}
+\newcommand{\NpNearPURECtrlA}{$<$0.001}
+\newcommand{\NpNearPURECtrlB}{$<$0.001}
+\newcommand{\NpNearPURECtrlC}{0.030}
+\newcommand{\NpNearPURECtrlD}{$<$0.001}
+\newcommand{\NpNearPURECtrlE}{$<$0.001}
+\newcommand{\NpNearPUREOLMoCBB}{$<$0.001}
+\newcommand{\NpNearPUREOLMoCHB}{0.008}
+\newcommand{\NpNearPUREQwenCFAFB}{0.021}
+\newcommand{\NpNearPUREQwenCFBFB}{$<$0.001}
+\newcommand{\NpNearPUREQwenCFDB}{1.000}
+\newcommand{\NpNearPUREQwenCFHB}{0.310}
+\newcommand{\NpNearPURESmolLMCBHB}{0.039}
+\newcommand{\NpNearPUREStarCoderCDB}{0.979}
+\newcommand{\NpcCtrlAPythiaEBAMall}{0.041}
+\newcommand{\NpcCtrlAPythiaEBAMseen}{0.237}
+\newcommand{\NpcCtrlAPythiaEBAMunseen}{0.043}
+\newcommand{\NpcCtrlBPythiaEBAMall}{$<$0.001}
+\newcommand{\NpcCtrlBPythiaEBAMseen}{$<$0.001}
+\newcommand{\NpcCtrlBPythiaEBAMunseen}{$<$0.001}
+\newcommand{\NpcCtrlCPythiaEBAMall}{$<$0.001}
+\newcommand{\NpcCtrlCPythiaEBAMseen}{$<$0.001}
+\newcommand{\NpcCtrlCPythiaEBAMunseen}{$<$0.001}
+\newcommand{\NpcCtrlDPythiaEBAMall}{$<$0.001}
+\newcommand{\NpcCtrlDPythiaEBAMseen}{0.024}
+\newcommand{\NpcCtrlDPythiaEBAMunseen}{$<$0.001}
+\newcommand{\NpcCtrlEQwenCFAFBall}{$<$0.001}
+\newcommand{\NpcCtrlEQwenCFAFBseen}{$<$0.001}
+\newcommand{\NpcCtrlEQwenCFAFBunseen}{$<$0.001}
+\newcommand{\NpcOLMoCBBall}{1.000}
+\newcommand{\NpcOLMoCHBall}{0.005}
+\newcommand{\NpcPythiaBEBall}{0.753}
+\newcommand{\NpcPythiaCIBall}{0.232}
+\newcommand{\NpcPythiaEBAMall}{1.000}
+\newcommand{\NpcQwenCFAFBall}{1.000}
+\newcommand{\NpcQwenCFBFBall}{0.041}
+\newcommand{\NpcQwenCFDBall}{1.000}
+\newcommand{\NpcQwenCFHBall}{0.467}
+\newcommand{\NpcSmolLMCBHBall}{0.999}
+\newcommand{\NpcStarCoderCDBall}{0.002}
+\newcommand{\NpctNumPROMISE}{20.1\%}
+\newcommand{\NpctNumPURE}{3.4\%}
+\newcommand{\NpctZeroPROMISE}{3.9\%}
+\newcommand{\NpctZeroPURE}{8.1\%}
+\newcommand{\NpowAllMax}{0.0\%}
+\newcommand{\NpowBand}{0.060}
+\newcommand{\NpowFrac}{30.0\%}
+\newcommand{\NpowHalf}{25.0\%}
+\newcommand{\NpowMaxFrac}{45\%}
+\newcommand{\NpowNear}{Pythia-1B}
+\newcommand{\NprefMaxPROMISE}{62.4\%}
+\newcommand{\NprefMaxPURE}{74.5\%}
+\newcommand{\NprefMinPROMISE}{44.5\%}
+\newcommand{\NprefMinPURE}{47.5\%}
+\newcommand{\NprefPROMISECtrlA}{95.2\%}
+\newcommand{\NprefPROMISECtrlB}{96.7\%}
+\newcommand{\NprefPROMISECtrlC}{93.1\%}
+\newcommand{\NprefPROMISECtrlD}{95.0\%}
+\newcommand{\NprefPROMISECtrlE}{97.0\%}
+\newcommand{\NprefPROMISEOLMoCBB}{52.5\%}
+\newcommand{\NprefPROMISEOLMoCHB}{53.0\%}
+\newcommand{\NprefPROMISEPythiaBEB}{56.4\%}
+\newcommand{\NprefPROMISEPythiaBGAM}{54.3\%}
+\newcommand{\NprefPROMISEPythiaBB}{57.7\%}
+\newcommand{\NprefPROMISEPythiaCIB}{62.4\%}
+\newcommand{\NprefPROMISEPythiaEBAM}{52.3\%}
+\newcommand{\NprefPROMISEPythiaHAM}{50.5\%}
+\newcommand{\NprefPROMISEQwenCFAFB}{54.8\%}
+\newcommand{\NprefPROMISEQwenCFBFB}{56.0\%}
+\newcommand{\NprefPROMISEQwenCFDB}{44.5\%}
+\newcommand{\NprefPROMISEQwenCFHB}{59.4\%}
+\newcommand{\NprefPROMISESmolLMCBHB}{54.0\%}
+\newcommand{\NprefPROMISEStarCoderCDB}{59.4\%}
+\newcommand{\NprefPURECtrlA}{72.7\%}
+\newcommand{\NprefPURECtrlB}{78.0\%}
+\newcommand{\NprefPURECtrlC}{65.7\%}
+\newcommand{\NprefPURECtrlD}{82.3\%}
+\newcommand{\NprefPURECtrlE}{86.5\%}
+\newcommand{\NprefPUREOLMoCBB}{68.1\%}
+\newcommand{\NprefPUREOLMoCHB}{74.5\%}
+\newcommand{\NprefPUREPythiaBEB}{59.4\%}
+\newcommand{\NprefPUREPythiaBGAM}{52.9\%}
+\newcommand{\NprefPUREPythiaBB}{67.5\%}
+\newcommand{\NprefPUREPythiaCIB}{69.5\%}
+\newcommand{\NprefPUREPythiaEBAM}{61.7\%}
+\newcommand{\NprefPUREPythiaHAM}{48.9\%}
+\newcommand{\NprefPUREQwenCFAFB}{66.2\%}
+\newcommand{\NprefPUREQwenCFBFB}{67.3\%}
+\newcommand{\NprefPUREQwenCFDB}{47.5\%}
+\newcommand{\NprefPUREQwenCFHB}{70.8\%}
+\newcommand{\NprefPURESmolLMCBHB}{63.2\%}
+\newcommand{\NprefPUREStarCoderCDB}{65.2\%}
+\newcommand{\NrhoPPROMISE}{0.019}
+\newcommand{\NrhoPPURE}{0.042}
+\newcommand{\NrhoPROMISE}{0.89}
+\newcommand{\NrhoPURE}{0.83}
+\newcommand{\NrmNOLMoCBBPROMISE}{10}
+\newcommand{\NrmNOLMoCBBPURE}{8}
+\newcommand{\NrmNOLMoCHBPROMISE}{10}
+\newcommand{\NrmNOLMoCHBPURE}{8}
+\newcommand{\NrmOLMoCBBPROMISELoss}{0.707}
+\newcommand{\NrmOLMoCBBPROMISEMinKpct}{0.761}
+\newcommand{\NrmOLMoCBBPROMISEMinKpctpp}{0.670}
+\newcommand{\NrmOLMoCBBPROMISEReferenceratio}{0.669}
+\newcommand{\NrmOLMoCBBPROMISESuffixcompletion}{0.506}
+\newcommand{\NrmOLMoCBBPROMISETwingapreferencecalibrated}{0.697}
+\newcommand{\NrmOLMoCBBPROMISETwinneighbour}{0.624}
+\newcommand{\NrmOLMoCBBPROMISEzlibratio}{0.678}
+\newcommand{\NrmOLMoCBBPURELoss}{0.474}
+\newcommand{\NrmOLMoCBBPUREMinKpct}{0.610}
+\newcommand{\NrmOLMoCBBPUREMinKpctpp}{0.611}
+\newcommand{\NrmOLMoCBBPUREReferenceratio}{0.614}
+\newcommand{\NrmOLMoCBBPURESuffixcompletion}{0.508}
+\newcommand{\NrmOLMoCBBPURETwingapreferencecalibrated}{0.639}
+\newcommand{\NrmOLMoCBBPURETwinneighbour}{0.506}
+\newcommand{\NrmOLMoCBBPUREzlibratio}{0.779}
+\newcommand{\NrmOLMoCHBPROMISELoss}{0.669}
+\newcommand{\NrmOLMoCHBPROMISEMinKpct}{0.690}
+\newcommand{\NrmOLMoCHBPROMISEMinKpctpp}{0.590}
+\newcommand{\NrmOLMoCHBPROMISEReferenceratio}{0.506}
+\newcommand{\NrmOLMoCHBPROMISESuffixcompletion}{0.553}
+\newcommand{\NrmOLMoCHBPROMISETwingapreferencecalibrated}{0.491}
+\newcommand{\NrmOLMoCHBPROMISETwinneighbour}{0.491}
+\newcommand{\NrmOLMoCHBPROMISEzlibratio}{0.622}
+\newcommand{\NrmOLMoCHBPURELoss}{0.437}
+\newcommand{\NrmOLMoCHBPUREMinKpct}{0.638}
+\newcommand{\NrmOLMoCHBPUREMinKpctpp}{0.583}
+\newcommand{\NrmOLMoCHBPUREReferenceratio}{0.467}
+\newcommand{\NrmOLMoCHBPURESuffixcompletion}{0.548}
+\newcommand{\NrmOLMoCHBPURETwingapreferencecalibrated}{0.554}
+\newcommand{\NrmOLMoCHBPURETwinneighbour}{0.428}
+\newcommand{\NrmOLMoCHBPUREzlibratio}{0.754}
+\newcommand{\NrmciOLMoCBBPROMISELoss}{[0.539, 0.854]}
+\newcommand{\NrmciOLMoCBBPROMISEMinKpct}{[0.635, 0.885]}
+\newcommand{\NrmciOLMoCBBPROMISEMinKpctpp}{[0.471, 0.831]}
+\newcommand{\NrmciOLMoCBBPROMISEReferenceratio}{[0.543, 0.792]}
+\newcommand{\NrmciOLMoCBBPROMISESuffixcompletion}{[0.359, 0.660]}
+\newcommand{\NrmciOLMoCBBPROMISETwingapreferencecalibrated}{[0.532, 0.839]}
+\newcommand{\NrmciOLMoCBBPROMISETwinneighbour}{[0.445, 0.807]}
+\newcommand{\NrmciOLMoCBBPROMISEzlibratio}{[0.503, 0.827]}
+\newcommand{\NrmciOLMoCBBPURELoss}{[0.150, 0.830]}
+\newcommand{\NrmciOLMoCBBPUREMinKpct}{[0.325, 0.859]}
+\newcommand{\NrmciOLMoCBBPUREMinKpctpp}{[0.366, 0.838]}
+\newcommand{\NrmciOLMoCBBPUREReferenceratio}{[0.401, 0.817]}
+\newcommand{\NrmciOLMoCBBPURESuffixcompletion}{[0.179, 0.811]}
+\newcommand{\NrmciOLMoCBBPURETwingapreferencecalibrated}{[0.373, 0.890]}
+\newcommand{\NrmciOLMoCBBPURETwinneighbour}{[0.283, 0.679]}
+\newcommand{\NrmciOLMoCBBPUREzlibratio}{[0.557, 0.956]}
+\newcommand{\NrmciOLMoCHBPROMISELoss}{[0.449, 0.860]}
+\newcommand{\NrmciOLMoCHBPROMISEMinKpct}{[0.490, 0.880]}
+\newcommand{\NrmciOLMoCHBPROMISEMinKpctpp}{[0.357, 0.794]}
+\newcommand{\NrmciOLMoCHBPROMISEReferenceratio}{[0.381, 0.636]}
+\newcommand{\NrmciOLMoCHBPROMISESuffixcompletion}{[0.383, 0.707]}
+\newcommand{\NrmciOLMoCHBPROMISETwingapreferencecalibrated}{[0.310, 0.677]}
+\newcommand{\NrmciOLMoCHBPROMISETwinneighbour}{[0.300, 0.695]}
+\newcommand{\NrmciOLMoCHBPROMISEzlibratio}{[0.425, 0.808]}
+\newcommand{\NrmciOLMoCHBPURELoss}{[0.144, 0.715]}
+\newcommand{\NrmciOLMoCHBPUREMinKpct}{[0.388, 0.857]}
+\newcommand{\NrmciOLMoCHBPUREMinKpctpp}{[0.355, 0.828]}
+\newcommand{\NrmciOLMoCHBPUREReferenceratio}{[0.311, 0.633]}
+\newcommand{\NrmciOLMoCHBPURESuffixcompletion}{[0.248, 0.828]}
+\newcommand{\NrmciOLMoCHBPURETwingapreferencecalibrated}{[0.270, 0.814]}
+\newcommand{\NrmciOLMoCHBPURETwinneighbour}{[0.233, 0.597]}
+\newcommand{\NrmciOLMoCHBPUREzlibratio}{[0.521, 0.944]}
+\newcommand{\NwEVPROMISE}{17}
+\newcommand{\NwEVPURE}{22}
+\newcommand{\NwZeroPROMISE}{13}
+\newcommand{\NwZeroPURE}{19}

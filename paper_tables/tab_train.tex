@@ -1,0 +1,17 @@
+\begin{tabular}{@{}llp{4.6cm}rrr@{}}
+\toprule
+Ctrl & Base & Training data & Ep. & Updates & Bg.\ tokens \\
+\midrule
+A & Pythia-410M & seen half (seed 7), ARFF lines, shuffled & 1 & 37 & -- \\
+B & Pythia-410M & same as A & 3 & 111 & -- \\
+C & Pythia-410M & seen half (seed 13), ARFF lines & 1 & 37 & -- \\
+D & Pythia-410M & seen half (seed 7), file order & 1 & 37 & -- \\
+E & Qwen2.5-0.5B & seen half (seed 7), ARFF lines & 1 & 37 & -- \\
+F & Pythia-410M & seen half, permuted labels & 1 & 37 & -- \\
+G & Pythia-410M & PROMISE\_exp projects 16--49 (no benchmark) & 1 & 37 & -- \\
+H & Pythia-410M & seen half, plain text & 1 & 37 & -- \\
+I & Pythia-410M & project-disjoint half, ARFF lines & 1 & 37 & -- \\
+J & Pythia-410M & seen half + 40k WikiText tokens & 1 & 312 & 40,213 \\
+K & Pythia-410M & seen half + 150k WikiText tokens & 1 & 1040 & 150,103 \\
+\bottomrule
+\end{tabular}

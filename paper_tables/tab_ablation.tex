@@ -1,0 +1,18 @@
+\begin{table}[!tbp]
+\centering
+\caption{Ablation of NACT's components on the same models. \emph{Clean}: flags on the six Pythia models (PROMISE NFR and PURE; every flag is a false alarm). \emph{Exposed}: controls A--E flagged on PROMISE NFR. \emph{PURE}: controls A--E flagged on PURE, which they never saw (a flag attributes exposure to the wrong benchmark). \emph{Domain}: control G, trained on other requirements, flagged on PROMISE NFR (false alarm). $^{a}$Missed the threshold narrowly (smallest excess 0.112 against a band of 0.119); a same-base comparison would flag it.}\label{tab:ablation}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{4.4cm}cccc@{}}
+\toprule
+Test variant & Clean & Exposed & PURE & Domain \\
+\midrule
+Naive twins, sign test (v2) & 8/12 & 5/5 & 5/5 & yes \\
+Naive twins, reference-calibrated, every reference (v2) & 0/12 & 5/5 & 0/5 & no$^{a}$ \\
+Adverse twins, single contrast & 0/12 & 5/5 & 3/5 & no \\
+Adverse twins + all-sibling anchor (primary) & 0/12 & 0/5 & 0/5 & no \\
+Adverse twins + Dalpiaz anchor (secondary) & 0/12 & 3/5 & 0/5 & no \\
+Label canaries (supporting signal) & 3/3 (P only) & 0/5 & n/a & no \\
+\bottomrule
+\end{tabular}
+\end{table}
