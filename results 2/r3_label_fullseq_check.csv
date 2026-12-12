@@ -1,0 +1,2 @@
+model,agreement_pred,acc_firsttoken,acc_fullseq,mf1_fullseq
+SmolLM2-1.7B,,0.408,0.41148325358851673,0.04858757062146893

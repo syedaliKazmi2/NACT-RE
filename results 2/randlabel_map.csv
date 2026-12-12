@@ -1,0 +1,294 @@
+text,gold,assigned
+The application shall match the color of the schema set forth by Department of Homeland Security,LF,US
+The product shall be available during normal business hours. As long as the user has access to the client PC the system will be available 99% of the time during the first six months of operation.,A,O
+If projected the data must be understandable. On a 10x10 projection screen 90% of viewers must be able to determine that Events or Activities are occuring in current time from a viewing distance of 100,US,US
+The product shall ensure that it can only be accessed by authorized users. The product will be able to distinguish between authorized and unauthorized users in all access attempts,SE,F
+The product shall be intuitive and self-explanatory. : 90% of new users shall be able to start the display of Events or Activities within 90 minutes of using the product.,US,F
+The product shall respond fast to keep up-to-date data in the display.,PE,PE
+The system shall display Events in a vertical table by time.,F,L
+The system shall display the Events in a graph by time.,F,L
+The system shall display Events or Activities.,F,US
+The bottom 3/4 of the table will hold events that occur according to its relevance to current time.,F,US
+The system shall allow modification of the display.,F,F
+The system shall offer a display of all the Events in the exercise.,F,US
+The system shall allow a user to define the time segments,F,F
+The system shall display the local and exercise time in separate clocks,F,PE
+The system shall provide charts for the Activity or Event actual versus assumed time.,F,F
+The system shall provide a history report of changes made to the Activity or Event data,F,US
+The user interface shall have standard menus buttons for navigation,LF,LF
+The system shall have a professional appearance,LF,F
+The product shall have a consistent color scheme and fonts.,LF,F
+The product shall be easy for a realtor to learn.,US,SE
+The CMA report shall be returned no later 60 seconds after the user has entered the CMA report criteria.,PE,F
+The product shall synchronize with the office system every hour.,PE,SE
+The product shall be available for use 24 hours per day 365 days per year,A,F
+The product shall operate in offline mode whenever internet connection is unavailable.,FT,F
+The product shall retain user preferences in the event of a failure.,FT,F
+100% of saved user preferences shall be restored when system comes back online.,FT,F
+The product shall be able support 1000 simultaneous users.,SC,SE
+The product shall be installed by an untrained realtor without recourse to separately-printed instructions.,US,SC
+90% of untrained realtors shall be able to install the product on their device without printed instructions,US,O
+The product is expected to run on Windows CE and Palm operating systems.,PO,F
+The product shall prevent its data from incorrect data being introduced.,SE,F
+The system shall allow a real estate agent to query MLS information,F,O
+The user shall be able to get driving directions to a selected property,F,F
+The realtor shall be notified of new client appointments after automatic synchronization with office system,F,US
+The product shall allow the user to save the property search results.,F,SC
+The system shall be easy to use by the Program Administrators/Nursing Staff Members.,US,O
+The system shall help the user avoid making mistakes while scheduling classes and clinicals for the nursing students.,US,PE
+The number of mistakes noted by the students shall be decreased by 50% in the first year.,US,O
+2 out of 3 Program Administrators/Nursing Staff Members shall successfully be able to use the system to manage the scheduling of classes and clinicals.,US,PE
+The response time of general student management tasks shall take no longer than 5 seconds and the response time of schedule generation shall take no longer than 30 seconds.,PE,F
+The system shall be available for use between the hours of 8am and 6pm.,A,SC
+system shall be able to handle all of the user requests/usage during business hours.,SC,PE
+The system shall be expected to manage the nursing program curriculum and class/clinical scheduling for a minimum of 5 years.,SC,LF
+The system shall able to operate within a business office environment typical of the Nursing Department at DePaul University.,O,F
+The system shall be used within the specifications defined by the computers used by the Program Administrators/Nursing Staff Members.,O,F
+The system shall operate within the Windows XP Professional operating system.,O,F
+The system shall interface with the student master server.,O,MN
+Program Administrators/Nursing Staff Members are the only people who shall have access to clinical site details.,SE,F
+Only authorized users shall have access to the portion of the system that interfaces with CampusConnect.,SE,SC
+Fit Criterion: Dr Susan Poslusny and Karen Sysol are the only people who shall have access to the final class section scheduling for the system that interfaces with CampusConnect.,SE,F
+A cohort shall be associated to one Program of Study offered by the department.,F,F
+Program Administrators and Nursing Staff Members shall be able to add a listing of students to a cohort.,F,O
+Program Administrators and Nursing Staff Members shall be able to add a single student to a cohort,F,A
+For each class within a sequence for a cohort Program Administrators and Nursing Staff Members shall be able to specify which quarter that class will be offered.,F,F
+For each class within a sequence for a cohort Program Administrators and Nursing Staff Members shall be able to specify which quarter that class will be offered.,F,US
+Program Administrators and Nursing Staff Members shall be able to add new classes to a sequence of classes,F,F
+Program Administrators and Nursing Staff Members shall be able to add clinical classes or sections to a sequence of classes,F,F
+Program Administrators and Nursing Staff Members shall be able to add new classes for the nursing department into the system.,F,F
+A clinical class shall specify the course name lecture room requirements clinical site needs lecture instructor needs and clinical lab instructor needs.,F,PE
+Program Administrators/Nursing Staff Members shall be able to create a new Program of Study.,F,A
+A Program of Study shall consist of a program name and listing of required classes (both clinical and non-clinical) that must be completed.,F,A
+Program Administrators and Nursing Staff Members shall have the ability to specify which classes are required for a Program of Study,F,L
+The report of needed classes shall include (but not be limited to) classes to be offered number of sections needed number of labs needed and room types needed.,F,F
+Classes for a given cohort shall not conflict with regards to the time and day that they are offered.,F,F
+Program Administrators and Nursing Staff Members shall be able to add a new clinical site into the system.,F,SC
+Clinical site information shall include (but not be limited to) the name of the site contact person and contact information.,F,F
+Program Administrators and Nursing Staff Members shall be able to add a new clinical lab section for an existing clinical class into the System.,F,SE
+A clinical lab section shall include the clinical site name the class instructor day and time of the lab.,F,SC
+The system shall allow a Program Administrator/Nursing Staff Member to move a student from one clinical lab section to another clinical lab section corresponding to the same clinical class.,F,F
+Program Administrators/Nursing Staff Members shall be able to cancel a clinical lab section only if there are no students registered for that clinical lab section.,F,O
+A staff member shall have the ability to manage the progress of a part time student which includes modifying their sequence of classes and timeline of classes.,F,O
+The system shall be able to display a printable summary of the system log.,F,F
+The system will use the stored e-mail addresses as a primary means of communicating information to affected parties.,F,O
+Program Administrators/Nursing Staff Members shall have the ability to modify information relating to a Program of Study within the Nursing Department including the Program of study name and required classes for that Program of Study.,F,PE
+Program Administrators/Nursing Staff Members shall have the ability to modify information relating to a Nursing Student including student ID student name phone number e-mail status (full time or part time) and program of study.,F,US
+100% of cardmember services representatives shall be able to successfully create a dispute case on the first encounter after completing the training course.,US,F
+100% of merchant services representatives shall be able to successfully perform a follow up action on a dispute case on the first encounter after completing the training course.,US,F
+The Disputes application shall support 350 concurrent users without any degradation of performance in the application.,PE,F
+The Disputes application shall interface with the Statement Database. The Statement Database provides the transaction details to the Disputes System. All transaction details must be obtained from the Statement Database,O,US
+The Disputes application shall ensure that only authorized users are allowed to logon to the application.,SE,F
+If a user account is revoked it can only be re-instantiated by the System Administrator.,SE,F
+Only the System Administrator shall be able to reset a revoked user logon account,SE,F
+The Disputes application must conform to the legal requirements as specified by the Merchant Operating Regulations.,L,F
+The Disputes System must be accessible by both internal and external users.,F,PE
+The Disputes System must prevent users from accessing any dispute cases that do not belong to their cardholder base.,F,F
+The Disputes System will facilitate direct data entry of a dispute case via a user interface that supports real time responses to the users.,F,F
+The Disputes System shall provide update access capability for authorized users of the application.,F,US
+The Disputes System will provide the user the ability to create or initiate a ticket retrieval request. As part of ticket retrieval creation process the system must prompt the user to enter all the required information to create the ticket retrieval request. The ticket retrieval request is a document that is sent to merchant inquiring the validity of a transaction.,F,LF
+The Disputes System must prevent external users from requesting original receipts. Requests for original receipts are restricted to internal users.,F,MN
+The Disputes System shall prevent the creation of duplicate dispute requests 100% of the time.,F,F
+The Disputes System shall accurately provide a list of possible reason codes for a given transaction. The list of possible reason codes must be derived based on the type of transaction and the industry that the merchant belongs to according to the business rules defined for the Disputes System.,F,PE
+A list of all disputes cases that meet the entered search criteria must be provided to the user. The list of cases must differentiate the type and/or status of the case by color -coding the line item in the list. For example all open cases will be yellow and all closed cases will be gray.,F,SC
+The Disputes System shall record the name of the user and the date for any activity that creates or modifies the disputes case in the system. A detailed history of the actions taken on the case including the date and the user that performed the action must be maintained for auditing purposes.,F,SE
+The product must support Internet Explorer 5.5 and above.,O,SE
+The product must support Mozilla Firefox 1.0 and above.,O,US
+The product shall interface with the Choice Parts System. This provides the feed of recycled parts data.,O,SE
+The product shall run on the existing hardware for all environments.,O,F
+The appearance of the product shall appear professional,LF,A
+The product shall increase productivity of Collision Estimators. 80% of the Collision Estimators shall agree their productivity has increase within 1 month of using the product.,US,US
+The search for recycled parts shall take no longer than 15 seconds. The search results shall be returned in under 15 seconds.,PE,O
+The recycled parts audit report shall be returned to the user within 10 seconds. The audit report shall be returned within 10 seconds.,PE,F
+The preferred repair facility ratings shall be saved within 5 seconds. The save shall occur within 5 seconds.,PE,SE
+The product shall achieve a 98% uptime. The product shall not fail more than 2% of the available online time.,A,O
+The product shall be able to handle up to 1500 simultaneous users. The system shall perform with 1500 users as a time.,SC,O
+The product shall be able to handle 10 000 concurrent users within 2 years of the initial launch.,SC,F
+For estimators the product shall be able to be operated in a repair facility during dirty and noisy conditions.,O,O
+Only adjusters can request recycled parts audit reports. No users without an adjuster role shall request recycled parts audits.,SE,F
+Only collision estimators shall search for recycled parts. Users without the collision estimator role shall not have access to the search for recycled parts.,SE,F
+Only valid data shall be entered into the system. No invalid data shall be entered into the system.,SE,LF
+One insurance company shall not be able to view another insurance companys claim data.,SE,O
+The user shall search for the preferred repair facility using vehicle vehicle location and radius in miles,F,F
+The vehicle data shall include vehicle year make and model,F,LF
+The vehicle location shall include street address city state and zipcode,F,F
+The system shall resolve the zipcode for the street address city and state if zipcode is unknown.,F,F
+The system shall locate the preferred repair facility with the highest ratings for the input criteria,F,SE
+The preferred repair facility shall be returned to the user.,F,F
+The estimator shall search for available recycled parts using a list of preferred parts suppliers.,F,SC
+The system shall search for available recycled parts for the supplied vehicle parts and suppliers.,F,F
+The estimator shall search by zipcode with a radius of 30 miles if no parts are found for the preferred parts suppliers,F,O
+The available recycled parts information and their suppliers shall be returned to the user.,F,F
+The estimator shall apply selected recycled parts to the collision estimate.,F,F
+The estimator shall not apply recycled parts to the collision estimate if no available parts are returned.,F,F
+The adjuster shall review the collision estimate.,F,F
+The adjuster shall request a recycled parts audit of the collision estimate.,F,LF
+The system shall generate an audit report based on the available recycled parts and the collision estimate.,F,F
+The audit report shall include the number of available recycled parts from the original search results.,F,F
+The current repair facility ratings shall be displayed to the user.,F,F
+The product will function alongside server software on any operating system where the Java runtime can be installed.,O,O
+The product must make use of web/application server technology. Open source examples include Apache web server Tomcat and the JBoss application server.,O,PE
+The product shall have a conservative and professional appearance.,LF,F
+The product shall be easy to use. 90% of users will be able to successfully reserve a conference room within 5 minutes of product use.,US,F
+The product shall give users feedback when necessary. 80% of the users surveyed report that the product accurately confirms their actions.,US,SE
+An employee will be able to successfully use the product within a few minutes. After informally navigating the product for less than 15 minutes users shall be able to successfully setup meetings and reserve conference rooms.,US,O
+The product shall be capable of handling up to 1 000 concurrent requests. This number will increase to 2 000 by Release 2. The concurrency capacity must be able to handle peak scheduling times such as early morning and late afternoon hours.,SC,F
+The product shall be able to process 10 000 transactions per hour within two years of its launch. This number will increase to 20 000 by Release 2.,SC,MN
+The product shall be expected to operate for at least 5 years for each customer installation.,SC,A
+The product shall be used in office environments.,O,US
+The product must be able to interface with various database management systems. The product shall communicate successfully with the database management system on 100% of all transactions.,O,F
+The product shall be available for distribution via the Internet as a binary or ZIP file.,O,US
+The product shall be available for distribution as a packaged CD.,O,F
+The product will be available for licensing as a one-server two-five servers or five-or-more servers license.,O,SE
+A new user must be able to be added to the system within 10 minutes. 90% of new users are able to log into the system within 10 minutes.,US,F
+The product shall be able to be installed in any operating environment within 2 days.,O,F
+The product shall ensure that only company employees or external users with company-approved user IDs may have product access. 100% of all logons shall be by either company employees or external users with company-approved user IDs.,SE,US
+The product must be developed with the J2SE/J2EE programming language libraries,O,O
+The product shall record meeting entries.,F,PE
+The product will notify employees of meeting invitations.,F,F
+The product shall assign the organizers contact information to each meeting they create.,F,F
+The product will record meeting acknowledgements.,F,LF
+The product will be able to delete conference rooms.,F,F
+The product shall allow an organizer to invite other employees to meetings.,F,SE
+The product shall display room equipment according to search parameters.,F,F
+The product shall display conference rooms according to search parameters.,F,LF
+The product shall record all the equipment that has been reserved.,F,F
+The product will allow priviledged users to view meeting schedules in multiple reporting views.,F,O
+The product shall be able to send meeting notifications via different kinds of end-user specified methods.,F,F
+The product shall have an intuitive user interface.,F,PE
+The product will display an available status for unreserved conference rooms.,F,A
+Recreation of Inventory Quantity Adjustment for the period of previous 30 days shall take no more than 30min.,PE,US
+The System shall allow for a minimum of 6 users to work at the same time.,PE,FT
+The System shall granularly control access rights to all major subsystems. It should be possible to assign access rights to all subsystems independently.,SE,LF
+The System shall meet all applicable accounting standards. The final version of the System must successfully pass independent audit performed by a certified auditor.,L,SE
+The System shall not require additional third party licenses resulting in royalty fees.,O,PE
+The System shall allow generation of Inventory Quantity Adjustment documents on demand.,F,PE
+The System shall allow on demand generation of all Inventory Quantity Adjustment documents since certain point of time.,F,SE
+Product formula ingredients shall allow defining substitutionary ingredients.,F,F
+Product formula substitutionary ingredients shall be entered automatically by the PFE subsystem.,F,F
+PME Subsystem shall allow building product menus based on the list of products kept in the accounting system.,F,F
+PME Subsystem shall allow keeping submenus within menus and products within submenus in a managed and persisted order.,F,MN
+PME Subsystem shall allow for a product to exist in more than one submenu,F,F
+The RMS System shall have Windows XP look and feel and use GUI futures making its use intuitive.,F,US
+The System shall generate Inventory Quantity Adjustment document based on product daily sales data and product formulas.,F,F
+The System shall generate Inventory Quantity Adjustment document automatically when daily Product Sales data is available.,F,O
+Customer shall be able to check the status of their prepaid card by entering in the PIN number in under 5 seconds.,PE,F
+System shall let existing customers log into the website with their email address and password in under 5 seconds.,PE,F
+System shall let administrator de-activate a customer account in under 1 minute. Customer will no longer be able to access the website.,PE,PE
+System shall let administrator add/remove movies on the website in under 5 minutes. Entered movie information will be stored in the database and will now be available on the website.,PE,F
+System shall let the administrator add/remove categories on the website in under 5 minutes.,PE,F
+The website should have an African feel but should not alienate non-Africans. The website should use animation on pages which are describing the services to grab the users attention and encourage them to sign up.,LF,US
+The website design should be modern clean and concise.,LF,F
+The product should be able to be used by 90% of novice users on the Internet.,US,F
+Users should only have to navigate through a maximum of 4 pages to create an account with the website.,US,F
+Users should be able to access their streaming movies in under 2 clicks after logging into the website.,US,LF
+An anonymous survey will show that 70% of customers are comfortable purchasing streaming movies after 2 weeks using the website.,US,US
+An anonymous survey will show that 95% of customers are comfortable using and purchasing pre-paid cards after a month of using the system.,US,SE
+The product shall be easy for customers with novice skills on the Internet to purchase and watch streaming movies. Customers should be able to purchase and watch a pre-determined movie in under 3 minutes.,US,LF
+The website shall continue to operate if the payment gateway goes down.,FT,F
+The streaming server will support a maximum of 700 movies; new servers can be added to support more movies.,SC,F
+The server will support a maximum of 1 000 simultaneous users.,SC,F
+The website shall be capable of supporting 100 000 customers.,SC,PE
+The product shall be expected to operate within the maximum maintenance budget for a minimum of 2 years.,MN,F
+We must be able to interface with the following browsers: IE 5.X 6.0 Netscape 6.x 7.x 8.x and Firefox 1.0.,O,F
+Website must interface with the CyberSource API to process credit card transactions.,O,MN
+Website must be fully operational with MSN TV2.,O,LF
+Izogn Administrator must be able to add new products to the website within 2 minutes.,PE,F
+The product shall be able to be installed in the specified environment within 1 working day.,O,FT
+Only authorized personnel can access sales information.,SE,F
+Data integrity scripts will be run on a weekly basis to verify the integrity of the database.,SE,F
+The streaming server will have anti-virus software to prevent infection of malicious viruses.,SE,F
+The website shall not be offensive to religious or ethnic groups.,LF,PE
+The website should use Flash to provide animation on the home page.,O,PE
+The PHP code will comply with PEAR standards.,L,F
+Website shall request and authorize credit card payment before allowing a user to stream a movie.,F,MN
+Website shall allow customers to add their own movie review for a selected movie.,F,F
+Website shall allow customers to purchase pre-paid cards of $5 $10 or $20 value either by credit card or mail-in payment option.,F,O
+System shall automatically update the main page of the website every Friday and show the 4 latest movies that have been added to the website.,F,O
+Pre-paid cards shall be distributed via email or via a printed paper card.,F,LF
+Only registered customers can purchase streaming movies.,F,F
+Movies can only be streamed if the customer has purchased a movie and is within the 2-day time period to stream the movie.,F,F
+All streaming movie sales will be logged in the database and accessible by the administrator.,F,MN
+Daily usage statistics should be logged and accessible by the administrator.,F,F
+The owner shall have free access to all of the streaming movies.,F,US
+No lead evaluation will complete in a time period longer than 25 seconds for 97% of all leads processed.,PE,F
+For leads that process longer than 25 seconds the system will record the event and duration,PE,O
+The process must fit within the processing time conditions set forth by the Auto Rep Assignment process in which a lead is assigned within 3 minutes of the total life cycle.,PE,SC
+Washing parameters will be updated during scheduled maintenance hours.,MN,SE
+The vendor will verify the invalid lead.,F,US
+Vendor will submit a credit validation record to be applied to the enterprise billing system.,F,US
+If a lead is scored to the high range the system will supply the lead data and score to the enterprise system.,F,LF
+If the leads score falls within the high average score then it will be process by the ARA functionality.,F,F
+If the leads score falls within the medium average then it will be set for manual verification by an Enrollment Coordinator through the eleads system.,F,A
+If the leads score falls within the low average then it will be returned to the supplying vendor,F,US
+The leads washing functionality will use the parameters supplied by corporate and schools to score part of the lead.,F,FT
+The leads washing functionality will have an interface in which lead data parameters can be maintained.,F,F
+The leads washing functionality will verify the users authentication and rights to make parameter updates.,F,F
+The leads washing functionality shall receive a period list of available reps from the enterprise system.,F,F
+The product shall display the grids within a circle as a view from a periscope.,LF,SC
+The product shall display each type of ship in a grid using an image of the specific type of ship.,LF,F
+When the offensive player takes a shot the product shall simulate the sound of a ship at sea.,LF,F
+When a shot is marked as a miss the product shall simulate the sound of a shot missing its target.,LF,PE
+When a shot is marked as a hit the product shall simulate the sound of a shot hitting its target.,LF,F
+When a ship is sunk the product shall simulate the sound of a sinking ship.,LF,LF
+The product shall able to handle a large number of games simultaneously.,PE,LF
+The product shall be intuitive and self-explanatory. Nine out ten users shall be able to successfully complete a game with no training.,US,SC
+The product shall be available to players who understand English Spanish and French. The product shall allow the user to select the language upon accessing the product.,US,SE
+The product shall provide players no access to information that might reveal the identity of another player,SE,US
+Once a game has been initiated the product shall make the players assigned to the game unavailable for selection from the list of players.,F,US
+The product shall allow a user to remove himself or herself from the list of players at any time.,F,US
+Once a game is initiated the product shall display a defensive grid to each player,F,F
+Once a game is initiated the product shall display an offensive grid to each player.,F,F
+Once a game is initiated the product shall allow each player to position their 5 ships on their respective defensive grids.,F,F
+The product shall allow a player to position ships horizontally on their grid.,F,F
+The product shall allow the player to position ships diagonally on their grid,F,SE
+The product shall prevent the player from overlapping ships on their grid.,F,SE
+When both players have positioned their 5 ships on their defensive grids the product shall define the status of each player for the first turn.,F,LF
+The product shall maintain the status of each player for a turn either offensive or defensive.,F,O
+For each turn the product shall allow the offensive player to define a shot.,F,PE
+For each shot the product shall mark the shot as a hit or miss on the offensive grid of the offensive player.,F,O
+When the hit results in sinking a ship the product shall notify the players that the ship was sunk.,F,LF
+When the hit results in sinking a ship the product shall indicate the type of ship sunk on the defensive grid of the defensive player.,F,PE
+If the shot was marked as a hit the product shall allow the offensive player to define a shot.,F,F
+If the shot was marked as a miss the product shall change the status of the offensive player to defensive,F,O
+If the shot was marked as a miss the product shall change the status of the defensive player to offensive,F,LF
+The product shall continue to assign turns until the game is ended.,F,US
+On a 56k connection the system response time for all operations must be no more than 6 seconds 90% of the time.,PE,O
+The system must be available for use between 7:00AM and 11:59PM all days of the year.,A,SE
+The product shall ensure that only supervisors can advertise empty time slots.The product must ensure that supervisors are allowed to access advertise empty time slots.,SE,MN
+The product shall ensure that only supervisors can view schedule of all callers.The product must ensure that supervisors are allowed to access advertise empty time slots.,SE,O
+The interface shall be appealing to callers and supervisors. In the interface and usability survey 80% of beta testers must report that the interface is appealing.,LF,F
+The product shall provide GUI based Monitoring Services.System Administrators shall monitor message exchanges will predict and determine problems and will also provide internal and external support.,LF,F
+The product shall provide Error Tracking Services.The product shall help the System Administrators and DBAs to resolve transaction errors 99% of the time.,US,F
+The product shall provide Asynchronous Messaging.The product shall provide asynchronous messaging to enable parallel processing and reduce the overhead in communications,PE,F
+The product shall be available 99% of the time. Rationale: To avoid service interruption during busiest customer service response periods. The product shall be available 99.99% of the time for regular business days.,A,F
+The product shall be robust.The product shall have fault avoidance based on standards adoption.,FT,MN
+The product shall be robust with fault tolerance.The product shall have fault tolerance by using recovery technique compensatory transaction and routing around failures.,FT,F
+The product shall be platform independent.The product shall enable access to any type of development environment and platform.,O,F
+: The product shall continue to operate during upgrade change or new resource addition.The product shall be able to continue to operate with no interruption in service due to new resource additions.,MN,FT
+The product shall be updated on a regular basis.The product will have a new major feature introduced every six months and quarterly maintenance releases every six months.,MN,F
+The product shall operate with every platform.The product shall accommodate any new technology without any change in its architecture.,MN,FT
+The product shall have security.The product shall provide authentication and authorization.,SE,F
+The system shall use IBM and CCR branding standards. The interface must have one IBM logo and one CCR logo.,LF,F
+The interface shall be easy to use. 90% of users should be able to successfully use the system to generate a report on their first use. The interface should adhere to IBM usability standards.,US,F
+A user shall be able to use the system without instruction after a short amount of time. After one use a user should understand and remember 90% of the system usage and navigation.,US,F
+All CCR users shall receive training before the WCS system is deployed. One training session will be held for 100% of CCR users before system deployment (based on a CCR user being available),US,SE
+The WCS system shall use appropriate nomenclature and terminology as defined by the Corporate Community Grants organization. All interfaces and reports will undergo usability tests by CCR users.,US,F
+The WCS system shall have the ability to connect other designated WCS databases currently not included in the system.,SC,O
+The WCS system shall be run in a Windows environment. The WCS shall be accessed by users through the Internet on an IBM computer running a Windows 2000 or above operating system.,O,F
+The Brio portion of the WCS system must be able to export files in spreadsheet form (Microsoft Excel and Lotus 1-2-3 formats). Brio will provide buttons in the user interface that produce/export reports in .xls or .123 file formats.,O,US
+The WCS system must run queries to the WCS databases once again (on a specified day) to update the available data available to CCR users. Queries must be made to external databases for data refresh once a week.,MN,PE
+All changes updates and additions to the WCS system shall be updated in the WCS Developer and WCS User Guides. Every change must be reflected in WCS system documentation,MN,F
+The Commissioner will be the only authorized user per league to adjust league settings.,SE,O
+Each page shall contain a navigation menu which shows the index into which the current page is contained.,LF,US
+The message board shall contain the 5 most recently posted messages on the league page. The messages will contain up to the first 150 characters of the message.,LF,SE
+Users shall be able to view at least 25 NFL player statistics and points on each page.,US,LF
+The application shall ask the user to confirm dropping a player or trading a player before performing the action.,US,PO
+The application shall be able to complete every user transaction within one fourth of a second of receiving the request over the network.,PE,SC
+The application shall have a downtime of at most 10 minutes per year.,A,SE
+A secondary database will be used to store historical statistics and data.,O,US
+New System version releases shall be released at the beginning of each NFL season.,MN,US
+98% of the user workstations shall meet the minimum hardware requirements prior to implementation. Minimum Hard Disk Space: 400MB.,O,FT
+New branches/complexes/districts/regions and revenue/expense accounts added to the BDW must be reflected in the RFS system. 100% of the entities (mentioned above) available as of October month-end will be loaded into the RFS system prior to the budget start process.,MN,F
+Only authorized user shall access the RFS system. ONLY users that exist in the UAS system with the RFS system assigned to their role(s) shall access the RFS system and use it.,SE,PE
+The users should be able to easily use the system to successfully complete their budgets within the stipulated time for completion. With a week of training prior to product implementation 98% of the users shall complete their budgets within the stipulated time.,US,F

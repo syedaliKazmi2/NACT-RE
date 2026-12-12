@@ -1,0 +1,5 @@
+dataset,n,near_dup_pairs,items_in_pairs
+PROMISE_NFR,622,5,10
+PROMISE split control_split.csv,585,1,2
+PROMISE split control_split_pythia410m-s13-ep1.csv,585,2,4
+PURE,1941,33,63
