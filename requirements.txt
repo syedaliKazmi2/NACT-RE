@@ -1,0 +1,11 @@
+torch>=2.3
+transformers>=4.56
+huggingface_hub>=0.24
+llama-cpp-python>=0.3.0
+pandas>=2.2
+numpy>=1.26
+scipy>=1.13
+scikit-learn>=1.5
+statsmodels>=0.14
+matplotlib>=3.8
+requests>=2.32

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+hf_cache/
+checkpoints/
+*.gguf
+*.safetensors
+*.bin
+*.aux
+*.log
+!logs/*.log
+.DS_Store
